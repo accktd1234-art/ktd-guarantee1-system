@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ใบทะเบียนคุมเงินค้ำประกันพนักงาน (รายบุคคล) - บริษัท เกียรติเทรดดิ้ง จำกัด</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ktd-navy: #0a1f44;
+      --ktd-navy-mid: #133168;
+      --ktd-gold: #c89b2b;
+      --ktd-gold-light: #f3d478;
+      --ktd-gold-dark: #8e6712;
+      --ktd-bg: #eef2f7;
+      --ktd-sheet-bg: #ffffff;
+      --ktd-text: #111827;
+      --ktd-section-bg: #fbf5e4;
+      --ktd-section-text: #5c4006;
+      --ktd-font-scale: 1;
+    }
+
+    body {
+      font-family: 'Sarabun', 'Prompt', sans-serif;
+      background-color: var(--ktd-bg);
+      color: var(--ktd-text);
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .font-prompt {
+      font-family: 'Prompt', 'Sarabun', sans-serif;
+    }
+
+    .ktd-gold-border {
+      border-color: var(--ktd-gold);
+    }
+
+    .ktd-header-banner {
+      background: linear-gradient(125deg, #040d1e 0%, var(--ktd-navy) 38%, #1d448a 74%, #966b12 114%, #e6be4c 148%, #fff1ad 172%);
+      border-bottom: 3px solid var(--ktd-gold);
+      box-shadow: inset 0 1px 0 rgba(255, 250, 224, 0.55), inset 0 -1px 0 rgba(120, 84, 9, 0.55), 0 8px 22px rgba(10, 31, 68, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ktd-header-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(108deg, transparent 20%, rgba(255, 244, 179, 0.16) 35%, rgba(218, 172, 52, 0.24) 48%, transparent 62%),
+        radial-gradient(circle at 88% 16%, rgba(250, 226, 142, 0.38) 0%, transparent 48%),
+        radial-gradient(circle at 10% 88%, rgba(218, 172, 52, 0.24) 0%, transparent 44%);
+      pointer-events: none;
+    }
+
+    .ktd-header-banner::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, #8c620c 0%, #fff4bd 25%, var(--ktd-gold) 50%, #fff4bd 75%, #8c620c 100%);
+      pointer-events: none;
+    }
+
+    .ktd-section-title {
+      background: linear-gradient(90deg, var(--ktd-section-bg) 0%, #fffdf5 52%, rgba(243, 212, 120, 0.28) 100%);
+      color: var(--ktd-section-text);
+      border-bottom: 1.5px solid rgba(200, 155, 43, 0.55);
+      border-left: 4px solid var(--ktd-gold);
+      box-shadow: inset 0 1px 0 rgba(255, 253, 242, 0.95);
+    }
+
+    .ktd-section-sub {
+      color: var(--ktd-section-text);
+      opacity: 0.78;
+    }
+
+    .ktd-gold-badge {
+      background: linear-gradient(135deg, #fff0ad 0%, #e5b83b 52%, var(--ktd-gold-dark) 100%);
+      color: var(--ktd-navy);
+    }
+
+    /* Dynamic Font Size & Text Color Scaling inside Document Sheet */
+    .a4-sheet {
+      font-size: calc(0.95rem * var(--ktd-font-scale));
+      color: var(--ktd-text);
+      width: 100%;
+      max-width: 1400px;
+      min-height: 1123px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .a4-sheet .ktd-section-title {
+      font-size: calc(0.95rem * var(--ktd-font-scale));
+    }
+
+    .a4-sheet .text-sm {
+      font-size: calc(0.875rem * var(--ktd-font-scale));
+    }
+
+    .a4-sheet .text-xs {
+      font-size: calc(0.75rem * var(--ktd-font-scale));
+    }
+
+    .form-line-input {
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px dotted #64748b;
+      padding: 2px 6px;
+      font-family: 'Sarabun', sans-serif;
+      font-size: calc(0.95rem * var(--ktd-font-scale));
+      color: var(--ktd-text);
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .form-line-input:focus {
+      outline: none;
+      border-bottom: 1.5px solid var(--ktd-navy);
+      background-color: rgba(243, 212, 120, 0.14);
+    }
+
+    .table-cell-input {
+      width: 100%;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      padding: 4px 6px;
+      font-family: 'Sarabun', sans-serif;
+      font-size: calc(0.875rem * var(--ktd-font-scale));
+      color: var(--ktd-text);
+    }
+
+    .table-cell-input:focus {
+      outline: none;
+      border-color: var(--ktd-gold);
+      background-color: #fffdf5;
+    }
+
+    select.clean-select-empty {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background-image: none;
+    }
+
+    select.clean-select-empty:focus {
+      appearance: auto;
+      -webkit-appearance: auto;
+      -moz-appearance: auto;
+    }
+
+    /* Thai Buddhist Date Input Wrapper */
+    .thai-date-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      overflow: visible;
+    }
+
+    .thai-date-picker-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      color: #64748b;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .thai-date-picker-btn:hover {
+      background-color: rgba(200, 155, 43, 0.2);
+      color: var(--ktd-navy);
+    }
+
+    .thai-date-native {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    .thai-date-wrap.is-empty-cell .thai-date-picker-btn {
+      opacity: 0;
+    }
+
+    .thai-date-wrap.is-empty-cell:hover .thai-date-picker-btn,
+    .thai-date-wrap.is-empty-cell:focus-within .thai-date-picker-btn {
+      opacity: 1;
+    }
+
+    /* Keep table selects clean and prevent clipping */
+    select.table-cell-input {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background-image: none;
+      overflow: visible;
+      text-overflow: clip;
+      white-space: nowrap;
+      padding-left: 8px;
+      padding-right: 8px;
+    }
+
+    .thai-date-wrap .table-cell-input {
+      padding-left: 4px;
+      padding-right: 2px;
+      letter-spacing: -0.02em;
+    }
+
+    .thai-date-wrap .thai-date-picker-btn {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+
+    /* Print Styles */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 2.5mm 3.5mm;
+      }
+
+      html, body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 9pt !important;
+        line-height: 1.24 !important;
+        width: 210mm !important;
+        min-height: 297mm !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-only-header {
+        display: block !important;
+      }
+
+      .a4-sheet {
+        box-shadow: none !important;
+        border: 1.5px solid var(--ktd-navy) !important;
+        margin: 0 auto !important;
+        padding: 8px 11px !important;
+        width: 100% !important;
+        max-width: 203mm !important;
+        min-height: 291mm !important;
+        max-height: 292mm !important;
+        overflow: hidden !important;
+        border-radius: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+
+      .a4-sheet .ktd-header-banner {
+        padding: 7px 11px !important;
+        margin-bottom: 5px !important;
+      }
+
+      .a4-sheet .ktd-header-banner img {
+        width: 48px !important;
+        height: 48px !important;
+      }
+
+      .a4-sheet .ktd-header-banner h1 {
+        font-size: 14pt !important;
+      }
+
+      .a4-sheet .ktd-header-banner p,
+      .a4-sheet .ktd-header-banner .ktd-gold-badge {
+        font-size: 8.4pt !important;
+        margin-top: 2px !important;
+      }
+
+      .a4-sheet > div:nth-of-type(2) {
+        padding: 3.5px 9px !important;
+        margin-bottom: 5px !important;
+        font-size: 8.6pt !important;
+      }
+
+      .a4-sheet .ktd-section-title {
+        padding: 4px 10px !important;
+        font-size: calc(9.2pt * var(--ktd-font-scale)) !important;
+        background: var(--ktd-section-bg) !important;
+        color: var(--ktd-section-text) !important;
+        border-bottom: 1px solid #cbd5e1 !important;
+        border-left: 3.5px solid var(--ktd-gold) !important;
+      }
+
+      .a4-sheet section {
+        margin-bottom: 5px !important;
+      }
+
+      .a4-sheet section:last-of-type {
+        margin-bottom: 0 !important;
+      }
+
+      .a4-sheet section > div.p-3,
+      .a4-sheet section > div.p-3\.5 {
+        padding: 6px 10px !important;
+      }
+
+      .a4-sheet .space-y-2\.5 > :not([hidden]) ~ :not([hidden]),
+      .a4-sheet .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 3.5px !important;
+      }
+
+      .a4-sheet table {
+        table-layout: fixed !important;
+        width: 100% !important;
+        border-collapse: collapse !important;
+      }
+
+      .a4-sheet table th,
+      .a4-sheet table td {
+        border: 1px solid #475569 !important;
+        padding: 2.5px 3.5px !important;
+        font-size: 8.3pt !important;
+        line-height: 1.24 !important;
+        overflow: visible !important;
+      }
+
+      .a4-sheet tbody tr {
+        height: 26px !important;
+      }
+
+      .form-line-input,
+      .table-cell-input,
+      select,
+      input,
+      textarea {
+        color: var(--ktd-text) !important;
+        font-size: calc(8.6pt * var(--ktd-font-scale)) !important;
+        line-height: 1.24 !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+      }
+
+      .a4-sheet .form-line-input {
+        height: 20px !important;
+      }
+
+      .a4-sheet .table-cell-input {
+        height: 21px !important;
+        padding-left: 3px !important;
+        padding-right: 3px !important;
+      }
+
+      .a4-sheet .table-cell-input.pr-5 {
+        padding-right: 3px !important;
+      }
+
+      .a4-sheet textarea {
+        rows: 1 !important;
+        height: 26px !important;
+        min-height: 26px !important;
+      }
+
+      .a4-sheet .grid.gap-4.pt-3 {
+        padding-top: 3.5px !important;
+        gap: 8px !important;
+      }
+
+      .a4-sheet .grid.gap-4.pt-3 > div {
+        padding: 5px 8px !important;
+      }
+
+      select.table-cell-input {
+        appearance: none !important;
+        -webkit-appearance: none !important;
+        -moz-appearance: none !important;
+        background-image: none !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        white-space: nowrap !important;
+      }
+
+      .thai-date-picker-btn {
+        display: none !important;
+      }
+
+      table {
+        page-break-inside: avoid !important;
+      }
+      tr {
+        page-break-inside: avoid !important;
+        page-break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    // =========================================================================
+    // 1. DEFAULT DATA & STATE CONFIGURATION (KTD)
+    // =========================================================================
+    const STORAGE_KEYS = {
+      STATE: 'ktd_guarantee_system_v1',
+      ADMIN_PIN: 'ktd_admin_pin_v1'
+    };
+
+    // Default inline SVG KTD Golden Gear Logo (Data URI for reliable rendering & canvas/print)
+    const DEFAULT_KTD_LOGO = "data:image/svg+xml;utf8," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+        <defs>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff0a8"/>
+            <stop offset="25%" stop-color="#e5b83b"/>
+            <stop offset="55%" stop-color="#b88614"/>
+            <stop offset="80%" stop-color="#f7da7c"/>
+            <stop offset="100%" stop-color="#7c5607"/>
+          </linearGradient>
+          <linearGradient id="navyInner" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#13336e"/>
+            <stop offset="100%" stop-color="#071633"/>
+          </linearGradient>
+        </defs>
+        <!-- Gear teeth -->
+        <g fill="url(#goldGrad)" stroke="#6e4b05" stroke-width="2">
+          <rect x="98" y="6" width="24" height="24" rx="3"/>
+          <rect x="98" y="190" width="24" height="24" rx="3"/>
+          <rect x="6" y="98" width="24" height="24" rx="3"/>
+          <rect x="190" y="98" width="24" height="24" rx="3"/>
+          <rect x="33" y="33" width="24" height="24" rx="3" transform="rotate(-45 45 45)"/>
+          <rect x="163" y="163" width="24" height="24" rx="3" transform="rotate(-45 175 175)"/>
+          <rect x="163" y="33" width="24" height="24" rx="3" transform="rotate(45 175 45)"/>
+          <rect x="33" y="163" width="24" height="24" rx="3" transform="rotate(45 45 175)"/>
+          <rect x="57" y="14" width="22" height="22" rx="3" transform="rotate(-22.5 68 25)"/>
+          <rect x="141" y="184" width="22" height="22" rx="3" transform="rotate(-22.5 152 195)"/>
+          <rect x="184" y="57" width="22" height="22" rx="3" transform="rotate(22.5 195 68)"/>
+          <rect x="14" y="141" width="22" height="22" rx="3" transform="rotate(22.5 25 152)"/>
+          <rect x="141" y="14" width="22" height="22" rx="3" transform="rotate(22.5 152 25)"/>
+          <rect x="57" y="184" width="22" height="22" rx="3" transform="rotate(22.5 68 195)"/>
+          <rect x="14" y="57" width="22" height="22" rx="3" transform="rotate(-22.5 25 68)"/>
+          <rect x="184" y="141" width="22" height="22" rx="3" transform="rotate(-22.5 195 152)"/>
+        </g>
+        <!-- Outer & Inner Gear Rings -->
+        <circle cx="110" cy="110" r="84" fill="url(#goldGrad)" stroke="#6e4b05" stroke-width="2.5"/>
+        <circle cx="110" cy="110" r="68" fill="url(#navyInner)" stroke="#f7da7c" stroke-width="2.5"/>
+        <circle cx="110" cy="110" r="61" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.75"/>
+        <!-- KTD Metallic Text -->
+        <text x="110" y="126" text-anchor="middle" font-family="Prompt, Arial, sans-serif" font-weight="800" font-size="52" fill="url(#goldGrad)" stroke="#473002" stroke-width="1.6" letter-spacing="2">KTD</text>
+      </svg>
+    `);
+
+    function createEmptyRows(count = 10) {
+      return Array.from({ length: count }, () => ({
+        date: '',
+        type: '',
+        amount: '',
+        method: '',
+        receiverSign: '',
+        remark: ''
+      }));
+    }
+
+    function createBlankRecord(id, label = 'รายการใหม่ (ยังไม่บันทึก)') {
+      return {
+        id,
+        label,
+        lastSavedAt: '',
+        docDate: '02/12/2569',
+        theme: {
+          pageBg: '#eef2f7',
+          sheetBg: '#ffffff',
+          textColor: '#111827',
+          primaryColor: '#0a1f44',
+          accentColor: '#c89b2b',
+          sectionBg: '#fbf5e4',
+          sectionTextColor: '#5c4006',
+          fontScale: '1'
+        },
+        guarantee: {
+          totalAmount: '',
+          paymentMode: 'cash_once',
+          installmentAmount: '',
+          installmentCount: '',
+          otherText: ''
+        },
+        rows: createEmptyRows(10),
+        refundSection: {
+          receiverName: '',
+          refundAmount: '',
+          refundMethod: 'cash',
+          receiverSignature: '',
+          receiverDate: '',
+          payerSignature: '',
+          payerDate: ''
+        },
+        notes: ''
+      };
+    }
+
+    function createSampleRecords() {
+      const sample1 = createBlankRecord('emp-001', 'นายสมชาย ใจดี (พนักงานขับรถ)');
+      sample1.docDate = '02/12/2569';
+      sample1.preparedBy = 'ฝ่ายบุคคล KTD';
+      sample1.employee = {
+        fullName: 'นายสมชาย ใจดี',
+        nickname: 'ชาย',
+        carPlate: '82-4519 นครสวรรค์',
+        position: 'พนักงานขับรถ',
+        startDate: '01/03/2568',
+        resignDate: '',
+        resignReason: ''
+      };
+      sample1.guarantee = {
+        totalAmount: '10,000',
+        paymentMode: 'installment',
+        installmentAmount: '1,000',
+        installmentCount: '8',
+        otherText: 'แรกเข้า 2,000 บาท ส่วนที่เหลือทยอยหักงวดละ 1,000 บาท'
+      };
+      sample1.rows[0] = {
+        date: '01/03/2568',
+        type: 'รับเงินค้ำประกัน',
+        amount: '2,000',
+        method: 'เงินสด',
+        receiverSign: 'สมชาย ใจดี',
+        remark: 'รับเงินงวดแรกวันเริ่มงาน'
+      };
+      sample1.rows[1] = {
+        date: '31/03/2568',
+        type: 'หักเงินค้ำประกัน',
+        amount: '1,000',
+        method: 'หักเงินเดือน',
+        receiverSign: 'สมชาย ใจดี',
+        remark: 'หักเงินเดือนรอบ มี.ค. 68 (งวดที่ 2)'
+      };
+      sample1.rows[2] = {
+        date: '30/04/2568',
+        type: 'หักเงินค้ำประกัน',
+        amount: '1,000',
+        method: 'หักเงินเดือน',
+        receiverSign: 'สมชาย ใจดี',
+        remark: 'หักเงินเดือนรอบ เม.ย. 68 (งวดที่ 3)'
+      };
+      sample1.notes = 'เอกสารครบถ้วนตามระเบียบบริษัท เกียรติเทรดดิ้ง จำกัด';
+
+      const sample2 = createBlankRecord('emp-002', 'นายวิชัย มั่นคง (พนักงานขาย)');
+      sample2.docDate = '02/12/2569';
+      sample2.preparedBy = 'ฝ่ายบัญชีและการเงิน';
+      sample2.employee = {
+        fullName: 'นายวิชัย มั่นคง',
+        nickname: 'ชัย',
+        carPlate: 'บษ-7789 นครสวรรค์',
+        position: 'พนักงานขาย',
+        startDate: '15/01/2568',
+        resignDate: '30/11/2569',
+        resignReason: 'ลาออกตามระเบียบ (แจ้งล่วงหน้าครบกำหนด)'
+      };
+      sample2.guarantee = {
+        totalAmount: '15,000',
+        paymentMode: 'cash_once',
+        installmentAmount: '',
+        installmentCount: '',
+        otherText: ''
+      };
+      sample2.rows[0] = {
+        date: '15/01/2568',
+        type: 'รับเงินค้ำประกัน',
+        amount: '15,000',
+        method: 'เงินสด',
+        receiverSign: 'วิชัย มั่นคง',
+        remark: 'ใบเสร็จรับเงิน RC-680115'
+      };
+      sample2.rows[1] = {
+        date: '01/12/2569',
+        type: 'คืนเงินค้ำประกัน',
+        amount: '15,000',
+        method: 'โอน',
+        receiverSign: 'วิชัย มั่นคง',
+        remark: 'ใบสำคัญจ่าย PV-691201'
+      };
+      sample2.refundSection = {
+        receiverName: 'นายวิชัย มั่นคง',
+        refundAmount: '15,000',
+        refundMethod: 'transfer',
+        receiverSignature: 'วิชัย มั่นคง',
+        receiverDate: '01/12/2569',
+        payerSignature: 'กนกวรรณ ศรีสุข',
+        payerDate: '01/12/2569'
+      };
+      sample2.notes = 'ตรวจสอบส่งมอบงานและทรัพย์สินบริษัทครบถ้วนแล้ว';
+
+      return [sample1, sample2];
+    }
+
+    const DEFAULT_STATE = {
+      activeTab: 'form',
+      isAdminLoggedIn: false,
+      loginPinInput: '',
+      company: {
+        name: 'บริษัท เกียรติเทรดดิ้ง จำกัด',
+        address: '274 ถนนมาตุลี ตำบลปากน้ำโพ อำเภอเมือง จังหวัดนครสวรรค์',
+        docTitle: 'ใบทะเบียนคุมเงินค้ำประกันพนักงาน (รายบุคคล)',
+        logo: DEFAULT_KTD_LOGO
+      },
+      theme: {
+        pageBg: '#eef2f7',
+        sheetBg: '#ffffff',
+        textColor: '#111827',
+        primaryColor: '#0a1f44',
+        accentColor: '#c89b2b',
+        sectionBg: '#fbf5e4',
+        sectionTextColor: '#5c4006',
+        fontScale: '1'
+      },
+      admins: [
+        { id: 'adm-1', name: 'ฝ่ายบุคคล (HR Manager)', role: 'ผู้ดูแลระบบหลัก (Super Admin)', active: true },
+        { id: 'adm-2', name: 'ฝ่ายบัญชีและการเงิน', role: 'ผู้ตรวจสอบยอดรับ-จ่าย', active: true }
+      ],
+      hideEmptyRowsInReport: true,
+      selectedRecordId: 'emp-001',
+      records: createSampleRecords(),
+      lastSavedBanner: '',
+      toastMessage: null,
+      showPrintPreviewModal: false,
+      showLedgerModal: false
+    };
+
+    function loadAdminPin() {
+      try {
+        return localStorage.getItem(STORAGE_KEYS.ADMIN_PIN) || 'ktd2569';
+      } catch (e) {
+        return 'ktd2569';
+      }
+    }
+
+    function saveAdminPin(newPin) {
+      try {
+        localStorage.setItem(STORAGE_KEYS.ADMIN_PIN, newPin);
+      } catch (e) {
+        // Ignore storage restriction errors
+      }
+    }
+
+    function loadInitialState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.STATE);
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        const parsed = JSON.parse(raw);
+        return {
+          ...structuredClone(DEFAULT_STATE),
+          ...parsed,
+          company: { ...DEFAULT_STATE.company, ...(parsed.company || {}) },
+          theme: { ...DEFAULT_STATE.theme, ...(parsed.theme || {}) },
+          records: Array.isArray(parsed.records) && parsed.records.length > 0
+            ? parsed.records
+            : createSampleRecords(),
+          toastMessage: null,
+          showPrintPreviewModal: false
+        };
+      } catch (e) {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    let adminPin = loadAdminPin();
+    let state = loadInitialState();
+    let toastTimer = null;
+
+    function persistState() {
+      try {
+        const toSave = {
+          activeTab: state.activeTab,
+          isAdminLoggedIn: state.isAdminLoggedIn,
+          company: state.company,
+          theme: state.theme,
+          admins: state.admins,
+          hideEmptyRowsInReport: state.hideEmptyRowsInReport,
+          selectedRecordId: state.selectedRecordId,
+          records: state.records,
+          lastSavedBanner: state.lastSavedBanner
+        };
+        localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(toSave));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function showToast(message, type = 'info') {
+      state.toastMessage = { message, type };
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        state.toastMessage = null;
+        render();
+      }, 3600);
+      render();
+    }
+
+    function applyThemeVariables() {
+      const root = document.documentElement;
+      root.style.setProperty('--ktd-bg', state.theme.pageBg || '#eef2f7');
+      root.style.setProperty('--ktd-sheet-bg', state.theme.sheetBg || '#ffffff');
+      root.style.setProperty('--ktd-text', state.theme.textColor || '#111827');
+      root.style.setProperty('--ktd-navy', state.theme.primaryColor || '#0a1f44');
+      root.style.setProperty('--ktd-gold', state.theme.accentColor || '#c89b2b');
+      root.style.setProperty('--ktd-section-bg', state.theme.sectionBg || '#fbf5e4');
+      root.style.setProperty('--ktd-section-text', state.theme.sectionTextColor || '#5c4006');
+      root.style.setProperty('--ktd-font-scale', state.theme.fontScale || '1');
+    }
+
+    function parseNum(val) {
+      if (val === undefined || val === null || val === '') return 0;
+      const num = parseFloat(String(val).replace(/,/g, '').trim());
+      return Number.isFinite(num) ? num : 0;
+    }
+
+    function formatCurrency(num) {
+      const n = parseNum(num);
+      return n.toLocaleString('th-TH', {
+        minimumFractionDigits: n % 1 === 0 ? 0 : 2,
+        maximumFractionDigits: 2
+      });
+    }
+
+    // =========================================================================
+    // 2. FORMATTING, DATE & RECORD HELPERS
+    // =========================================================================
+    function formatCommaInput(raw) {
+      const cleaned = String(raw).replace(/[^0-9.]/g, '');
+      if (!cleaned) return '';
+      const parts = cleaned.split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      return parts.length > 1 ? `${parts[0]}.${parts[1].slice(0, 2)}` : parts[0];
+    }
+
+    // Convert ISO YYYY-MM-DD (CE) to Thai Buddhist DD/MM/BBBB
+    function isoToThaiDate(isoStr) {
+      if (!isoStr || !/^\d{4}-\d{2}-\d{2}$/.test(isoStr)) return '';
+      const [yyyy, mm, dd] = isoStr.split('-');
+      const beYear = parseInt(yyyy, 10) + 543;
+      return `${dd}/${mm}/${beYear}`;
+    }
+
+    // Convert Thai Buddhist DD/MM/BBBB to ISO YYYY-MM-DD (CE) for native calendar sync
+    function thaiDateToIso(thaiStr) {
+      if (!thaiStr) return '';
+      const m = String(thaiStr).trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+      if (!m) return '';
+      const dd = m[1].padStart(2, '0');
+      const mm = m[2].padStart(2, '0');
+      let year = parseInt(m[3], 10);
+      if (year > 2400) year -= 543;
+      if (year < 1900 || year > 2200) return '';
+      return `${String(year).padStart(4, '0')}-${mm}-${dd}`;
+    }
+
+    function getThaiTimestampNow() {
+      const now = new Date();
+      const dd = String(now.getDate()).padStart(2, '0');
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const yyyy = now.getFullYear() + 543;
+      const hh = String(now.getHours()).padStart(2, '0');
+      const min = String(now.getMinutes()).padStart(2, '0');
+      const sec = String(now.getSeconds()).padStart(2, '0');
+      return `${dd}/${mm}/${yyyy} เวลา ${hh}:${min}:${sec} น.`;
+    }
+
+    function isRowRecorded(row) {
+      return Boolean(
+        (row.date && row.date.trim()) ||
+        (row.type && row.type.trim()) ||
+        (row.amount && parseNum(row.amount) !== 0) ||
+        (row.method && row.method.trim()) ||
+        (row.receiverSign && row.receiverSign.trim()) ||
+        (row.remark && row.remark.trim())
+      );
+    }
+
+    function calculateRecordSummary(record) {
+      let received = 0; // รับเงินค้ำประกัน + หักเงินค้ำประกัน
+      let refunded = 0; // คืนเงินค้ำประกัน
+      let recordedCount = 0;
+
+      record.rows.forEach((row) => {
+        if (isRowRecorded(row)) recordedCount += 1;
+        const amt = parseNum(row.amount);
+        const typeStr = (row.type || '').trim();
+        if (typeStr.includes('คืน')) {
+          refunded += amt;
+        } else if (typeStr.includes('รับ') || typeStr.includes('หัก') || amt > 0) {
+          received += amt;
+        }
+      });
+
+      const netBalance = received - refunded;
+      const targetAmount = parseNum(record.guarantee && record.guarantee.totalAmount);
+      const remainingToCollect = Math.max(0, targetAmount - received);
+      const hasResigned = Boolean((record.employee && record.employee.resignDate && record.employee.resignDate.trim()));
+
+      let statusCode = 'pending';
+      let statusLabel = 'ยังไม่เริ่มรับ/หักเงินค้ำประกัน';
+      let statusDetail = targetAmount > 0 ? `ต้องเก็บให้ครบ ${formatCurrency(targetAmount)} บาท` : 'ยังไม่ได้ระบุวงเงินเป้าหมาย';
+      let badgeTone = 'slate';
+
+      if (hasResigned) {
+        if (netBalance <= 0 && refunded > 0) {
+          statusCode = 'refunded_done';
+          statusLabel = 'ลาออกแล้ว • คืนเงินค้ำประกันครบถ้วน';
+          statusDetail = `รับ/หักรวม ${formatCurrency(received)} บ. | คืนแล้ว ${formatCurrency(refunded)} บ.`;
+          badgeTone = 'teal';
+        } else if (netBalance > 0) {
+          statusCode = 'pending_refund';
+          statusLabel = 'แจ้งเตือน: พนักงานลาออก (รอคืนเงินค้ำประกัน)';
+          statusDetail = `มียอดค้างคืนพนักงานจำนวน ${formatCurrency(netBalance)} บาท`;
+          badgeTone = 'rose';
+        } else {
+          statusCode = 'resigned_zero';
+          statusLabel = 'ลาออกแล้ว (ไม่มียอดค้างคืน)';
+          statusDetail = 'ไม่มียอดเงินค้ำประกันคงเหลือ';
+          badgeTone = 'slate';
+        }
+      } else if (refunded > 0 && netBalance <= 0) {
+        statusCode = 'refunded_done';
+        statusLabel = 'คืนเงินค้ำประกันเรียบร้อยแล้ว';
+        statusDetail = `คืนเงินครบ ${formatCurrency(refunded)} บาท`;
+        badgeTone = 'teal';
+      } else if (targetAmount > 0 && received >= targetAmount) {
+        statusCode = 'collected_full';
+        statusLabel = 'รับ/หักเงินค้ำประกันครบตามวงเงินแล้ว';
+        statusDetail = `สะสมครบ ${formatCurrency(received)} / ${formatCurrency(targetAmount)} บาท`;
+        badgeTone = 'emerald';
+      } else if (received > 0) {
+        statusCode = 'collecting';
+        statusLabel = 'อยู่ระหว่างรับ/ทยอยหักเงินค้ำประกัน';
+        statusDetail = targetAmount > 0
+          ? `รับแล้ว ${formatCurrency(received)} บ. (ค้างรับอีก ${formatCurrency(remainingToCollect)} บ.)`
+          : `ยอดรับ/หักสะสมปัจจุบัน ${formatCurrency(received)} บาท`;
+        badgeTone = 'amber';
+      }
+
+      return {
+        received,
+        refunded,
+        netBalance,
+        recordedCount,
+        targetAmount,
+        remainingToCollect,
+        hasResigned,
+        statusCode,
+        statusLabel,
+        statusDetail,
+        badgeTone
+      };
+    }
+
+    function getCurrentRecord() {
+      const found = state.records.find((r) => r.id === state.selectedRecordId);
+      if (found) return found;
+      return state.records[0];
+    }
+
+    function syncRecordLabel(record) {
+      const namePart = (record.employee.fullName || '').trim();
+      const posPart = (record.employee.position || '').trim();
+      if (namePart && posPart) {
+        record.label = `${namePart} (${posPart})`;
+      } else if (namePart) {
+        record.label = namePart;
+      } else {
+        record.label = `รายการใหม่ (${record.id})`;
+      }
+    }
+
+    // =========================================================================
+    // 3. ACTIONS & EVENT HANDLERS
+    // =========================================================================
+    function setActiveTab(tab) {
+      if (tab === 'admin' && !state.isAdminLoggedIn) {
+        state.activeTab = 'admin';
+        render();
+        return;
+      }
+      state.activeTab = tab;
+      persistState();
+      render();
+    }
+
+    function selectRecord(recordId) {
+      state.selectedRecordId = recordId;
+      persistState();
+      render();
+    }
+
+    function addNewEmployeeRecord() {
+      const newId = 'emp-' + Date.now().toString().slice(-6);
+      const newRec = createBlankRecord(newId, `พนักงานใหม่ #${state.records.length + 1}`);
+      state.records.push(newRec);
+      state.selectedRecordId = newId;
+      state.activeTab = 'form';
+      persistState();
+      showToast('สร้างใบทะเบียนคุมพนักงานใหม่เรียบร้อยแล้ว', 'success');
+      render();
+    }
+
+    function deleteCurrentRecord() {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาเข้าสู่ระบบ Admin ก่อนลบข้อมูลพนักงาน', 'error');
+        return;
+      }
+      if (state.records.length <= 1) {
+        showToast('ต้องมีใบทะเบียนคุมอย่างน้อย 1 รายการในระบบ', 'error');
+        return;
+      }
+      const current = getCurrentRecord();
+      state.records = state.records.filter((r) => r.id !== current.id);
+      state.selectedRecordId = state.records[0].id;
+      persistState();
+      showToast(`ลบรายการ "${current.label}" แล้ว`, 'info');
+      render();
+    }
+
+    function clearCurrentRecordEntries() {
+      const current = getCurrentRecord();
+      const fresh = createBlankRecord(current.id, current.label);
+      const idx = state.records.findIndex((r) => r.id === current.id);
+      state.records[idx] = fresh;
+      persistState();
+      showToast('ล้างข้อมูลในใบทะเบียนปัจจุบันเรียบร้อยแล้ว', 'info');
+      render();
+    }
+
+    function saveCurrentWork() {
+      const rec = getCurrentRecord();
+      syncRecordLabel(rec);
+      const savedStamp = getThaiTimestampNow();
+      rec.lastSavedAt = savedStamp;
+      state.lastSavedBanner = savedStamp;
+      persistState();
+      const displayName = (rec.employee.fullName || '').trim() || rec.label;
+      showToast(`บันทึกงาน "${displayName}" เรียบร้อยแล้ว (${savedStamp})`, 'success');
+      render();
+    }
+
+    function downloadBackupJson() {
+      saveCurrentWork();
+      const payload = {
+        app: 'KTD_GUARANTEE_SYSTEM',
+        exportedAt: getThaiTimestampNow(),
+        company: state.company,
+        theme: state.theme,
+        admins: state.admins,
+        selectedRecordId: state.selectedRecordId,
+        records: state.records
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const rec = getCurrentRecord();
+      const safeName = (rec.employee.fullName || 'ทั้งหมด').replace(/\s+/g, '_');
+      a.href = url;
+      a.download = `บันทึกงานค้ำประกัน_KTD_${safeName}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('ดาวน์โหลดไฟล์สำรองงาน (.json) เรียบร้อยแล้ว', 'success');
+    }
+
+    function handleLoadBackupJson(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (!parsed || !Array.isArray(parsed.records) || parsed.records.length === 0) {
+            showToast('ไฟล์สำรองไม่ถูกต้องหรือไม่พบรายการพนักงาน', 'error');
+            return;
+          }
+          state.records = parsed.records;
+          if (parsed.selectedRecordId && state.records.some((r) => r.id === parsed.selectedRecordId)) {
+            state.selectedRecordId = parsed.selectedRecordId;
+          } else {
+            state.selectedRecordId = state.records[0].id;
+          }
+          if (parsed.company && state.isAdminLoggedIn) {
+            state.company = { ...state.company, ...parsed.company };
+          }
+          if (parsed.theme && state.isAdminLoggedIn) {
+            state.theme = { ...state.theme, ...parsed.theme };
+            applyThemeVariables();
+          }
+          state.lastSavedBanner = getThaiTimestampNow();
+          persistState();
+          showToast(`โหลดข้อมูลจากไฟล์ "${file.name}" สำเร็จ (${state.records.length} แฟ้ม)`, 'success');
+          render();
+        } catch (err) {
+          showToast('ไม่สามารถอ่านไฟล์ JSON ได้ กรุณาตรวจสอบไฟล์อีกครั้ง', 'error');
+        } finally {
+          event.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function updateField(path, value) {
+      const rec = getCurrentRecord();
+      const parts = path.split('.');
+      let target = rec;
+      for (let i = 0; i < parts.length - 1; i++) {
+        target = target[parts[i]];
+      }
+      target[parts[parts.length - 1]] = value;
+      if (path === 'employee.fullName' || path === 'employee.position') {
+        syncRecordLabel(rec);
+      }
+      persistState();
+    }
+
+    function updateTableRow(rowIndex, field, value) {
+      const rec = getCurrentRecord();
+      if (!rec.rows[rowIndex]) return;
+      if (field === 'amount') {
+        rec.rows[rowIndex][field] = formatCommaInput(value);
+      } else {
+        rec.rows[rowIndex][field] = value;
+      }
+      persistState();
+      if (field === 'method') {
+        render();
+      } else {
+        updateLiveSummaryUI();
+      }
+    }
+
+    function handleFieldDatePick(path, isoValue) {
+      const thaiDate = isoToThaiDate(isoValue);
+      if (!thaiDate) return;
+      updateField(path, thaiDate);
+      render();
+    }
+
+    function handleTableDatePick(rowIndex, isoValue) {
+      const thaiDate = isoToThaiDate(isoValue);
+      if (!thaiDate) return;
+      updateTableRow(rowIndex, 'date', thaiDate);
+      render();
+    }
+
+    function updateLiveSummaryUI() {
+      const rec = getCurrentRecord();
+      const sum = calculateRecordSummary(rec);
+      const elRec = document.getElementById('live-sum-received');
+      const elRef = document.getElementById('live-sum-refunded');
+      const elNet = document.getElementById('live-sum-net');
+      if (elRec) elRec.textContent = formatCurrency(sum.received) + ' บาท';
+      if (elRef) elRef.textContent = formatCurrency(sum.refunded) + ' บาท';
+      if (elNet) elNet.textContent = formatCurrency(sum.netBalance) + ' บาท';
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const pinInput = document.getElementById('admin-pin-input');
+      const val = (pinInput ? pinInput.value : state.loginPinInput || '').trim();
+      if (val === adminPin) {
+        state.isAdminLoggedIn = true;
+        state.loginPinInput = '';
+        state.activeTab = 'admin';
+        persistState();
+        showToast('เข้าสู่ระบบ Admin สำเร็จ สามารถจัดการระบบและตั้งค่าได้', 'success');
+        render();
+      } else {
+        showToast('รหัสผ่าน Admin ไม่ถูกต้อง (ค่าเริ่มต้นคือ ktd2569)', 'error');
+      }
+    }
+
+    function handleAdminLogout() {
+      state.isAdminLoggedIn = false;
+      persistState();
+      showToast('ออกจากระบบ Admin เรียบร้อยแล้ว', 'info');
+      render();
+    }
+
+    function handleChangeAdminPin() {
+      if (!state.isAdminLoggedIn) {
+        showToast('เฉพาะ Admin เท่านั้นที่เปลี่ยนรหัสผ่านได้', 'error');
+        return;
+      }
+      const input = document.getElementById('new-admin-pin');
+      const nextPin = (input ? input.value : '').trim();
+      if (nextPin.length < 4) {
+        showToast('กรุณากำหนดรหัสผ่านใหม่อย่างน้อย 4 ตัวอักษร', 'error');
+        return;
+      }
+      adminPin = nextPin;
+      saveAdminPin(nextPin);
+      if (input) input.value = '';
+      showToast('อัปเดตรหัสผ่าน Admin ใหม่เรียบร้อยแล้ว', 'success');
+    }
+
+    function handleAddAdmin() {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนเพิ่มผู้ดูแลระบบ', 'error');
+        return;
+      }
+      const nameEl = document.getElementById('new-admin-name');
+      const roleEl = document.getElementById('new-admin-role');
+      const name = (nameEl ? nameEl.value : '').trim();
+      const role = (roleEl ? roleEl.value : '').trim() || 'Admin ประจำระบบ';
+      if (!name) {
+        showToast('กรุณาระบุชื่อผู้ทำหน้าที่เป็น Admin', 'error');
+        return;
+      }
+      state.admins.push({
+        id: 'adm-' + Date.now(),
+        name,
+        role,
+        active: true
+      });
+      if (nameEl) nameEl.value = '';
+      persistState();
+      showToast(`เพิ่ม "${name}" เป็น Admin เรียบร้อยแล้ว`, 'success');
+      render();
+    }
+
+    function handleToggleAdminActive(adminId) {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนเปลี่ยนสถานะผู้ดูแล', 'error');
+        return;
+      }
+      const target = state.admins.find((a) => a.id === adminId);
+      if (!target) return;
+      target.active = !target.active;
+      persistState();
+      render();
+    }
+
+    function handleRemoveAdmin(adminId) {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนลบรายชื่อ', 'error');
+        return;
+      }
+      if (state.admins.length <= 1) {
+        showToast('ต้องมีผู้ดูแลระบบอย่างน้อย 1 ท่าน', 'error');
+        return;
+      }
+      state.admins = state.admins.filter((a) => a.id !== adminId);
+      persistState();
+      showToast('ลบรายชื่อผู้ดูแลระบบแล้ว', 'info');
+      render();
+    }
+
+    function handleLogoUpload(event) {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาเข้าสู่ระบบ Admin ก่อนเปลี่ยนโลโก้บริษัท', 'error');
+        event.target.value = '';
+        return;
+      }
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      if (!file.type.startsWith('image/')) {
+        showToast('กรุณาเลือกไฟล์รูปภาพ (PNG, JPG, SVG, WEBP)', 'error');
+        return;
+      }
+      if (file.size > 2 * 1024 * 1024) {
+        showToast('ขนาดไฟล์โลโก้ควรไม่เกิน 2 MB เพื่อประสิทธิภาพการบันทึก', 'error');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        state.company.logo = e.target.result;
+        persistState();
+        showToast('เปลี่ยนโลโก้บริษัทเรียบร้อยแล้ว', 'success');
+        render();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetLogoToDefault() {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนรีเซ็ตโลโก้', 'error');
+        return;
+      }
+      state.company.logo = DEFAULT_KTD_LOGO;
+      persistState();
+      showToast('คืนค่าโลโก้เฟืองทอง KTD มาตรฐานแล้ว', 'success');
+      render();
+    }
+
+    function updateCompanyInfo(field, value) {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนแก้ไขข้อมูลบริษัท', 'error');
+        return;
+      }
+      state.company[field] = value;
+      persistState();
+    }
+
+    function updateThemeSetting(field, value) {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนเปลี่ยนสีธีม', 'error');
+        return;
+      }
+      state.theme[field] = value;
+      applyThemeVariables();
+      persistState();
+      render();
+    }
+
+    function updateQuickTypography(field, value) {
+      state.theme[field] = value;
+      applyThemeVariables();
+      persistState();
+      render();
+    }
+
+    function resetThemeToKTD() {
+      if (!state.isAdminLoggedIn) {
+        showToast('กรุณาล็อกอิน Admin ก่อนรีเซ็ตธีม', 'error');
+        return;
+      }
+      state.theme = structuredClone(DEFAULT_STATE.theme);
+      state.company.name = DEFAULT_STATE.company.name;
+      state.company.address = DEFAULT_STATE.company.address;
+      state.company.docTitle = DEFAULT_STATE.company.docTitle;
+      state.company.logo = DEFAULT_KTD_LOGO;
+      applyThemeVariables();
+      persistState();
+      showToast('รีเซ็ตสีสัน ข้อมูลบริษัท และโลโก้ตามแบบ KTD เรียบร้อยแล้ว', 'success');
+      render();
+    }
+
+    function exportCSV() {
+      const rec = getCurrentRecord();
+      const sum = calculateRecordSummary(rec);
+      const rowsToExport = rec.rows.filter((r) => isRowRecorded(r));
+
+      const lines = [];
+      lines.push([state.company.name, state.company.docTitle].map(csvEscape).join(','));
+      lines.push(['ที่อยู่', state.company.address].map(csvEscape).join(','));
+      lines.push(['วันที่จัดทำ', rec.docDate, 'ผู้จัดทำ', rec.preparedBy].map(csvEscape).join(','));
+      lines.push(['ชื่อ-นามสกุล', rec.employee.fullName, 'ชื่อเล่น', rec.employee.nickname, 'ทะเบียนรถ', rec.employee.carPlate, 'ตำแหน่ง', rec.employee.position].map(csvEscape).join(','));
+      lines.push(['วันที่เริ่มงาน', rec.employee.startDate, 'วันที่ลาออก', rec.employee.resignDate, 'สาเหตุที่ลาออก', rec.employee.resignReason].map(csvEscape).join(','));
+      lines.push(['วงเงินค้ำประกันทั้งหมด (บาท)', rec.guarantee.totalAmount].map(csvEscape).join(','));
+      lines.push([]);
+      lines.push(['ลำดับ', 'วันที่', 'รายการ', 'จำนวนเงิน (บาท)', 'วิธีรับเงิน', 'ลายมือชื่อผู้รับเงิน', 'เอกสารอ้างอิง / หมายเหตุ'].map(csvEscape).join(','));
+
+      rowsToExport.forEach((r, idx) => {
+        lines.push([
+          idx + 1,
+          r.date,
+          r.type,
+          r.amount,
+          r.method,
+          r.receiverSign,
+          r.remark
+        ].map(csvEscape).join(','));
+      });
+
+      lines.push([]);
+      lines.push(['สรุปยอดรับ/หักรวม (บาท)', formatCurrency(sum.received), 'สรุปยอดคืนรวม (บาท)', formatCurrency(sum.refunded), 'ยอดคงเหลือสุทธิ (บาท)', formatCurrency(sum.netBalance)].map(csvEscape).join(','));
+
+      const bom = '\uFEFF';
+      const blob = new Blob([bom + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const safeName = (rec.employee.fullName || 'พนักงาน').replace(/\s+/g, '_');
+      a.href = url;
+      a.download = `ทะเบียนคุมเงินค้ำประกัน_${safeName}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('ส่งออกไฟล์ CSV (รองรับ Excel ภาษาไทย) เรียบร้อยแล้ว', 'success');
+    }
+
+    function csvEscape(val) {
+      const s = String(val === undefined || val === null ? '' : val);
+      return `"${s.replace(/"/g, '""')}"`;
+    }
+
+    function openPrintPreviewModal() {
+      state.showPrintPreviewModal = true;
+      render();
+    }
+
+    function closePrintPreviewModal() {
+      state.showPrintPreviewModal = false;
+      render();
+    }
+
+    function triggerActualPrint() {
+      state.showPrintPreviewModal = false;
+      render();
+      setTimeout(() => {
+        window.print();
+      }, 120);
+    }
+
+    function openEmployeeLedgerModal() {
+      state.showLedgerModal = true;
+      render();
+    }
+
+    function closeEmployeeLedgerModal() {
+      state.showLedgerModal = false;
+      render();
+    }
+
+    function exportEmployeeLedgerCSV() {
+      const rec = getCurrentRecord();
+      const sum = calculateRecordSummary(rec);
+      const recordedRows = rec.rows.map((r, i) => ({ ...r, lineNo: i + 1 })).filter((r) => isRowRecorded(r));
+
+      const lines = [];
+      lines.push([state.company.name, 'รายงานสรุปรายการรับ-จ่ายเงินค้ำประกันรายบุคคล'].map(csvEscape).join(','));
+      lines.push(['ชื่อ-นามสกุล', rec.employee.fullName || rec.label, 'ตำแหน่ง', rec.employee.position || '-', 'ทะเบียนรถ', rec.employee.carPlate || '-'].map(csvEscape).join(','));
+      lines.push(['สถานะการรับ-จ่าย', sum.statusLabel, 'วงเงินเป้าหมาย (บาท)', formatCurrency(sum.targetAmount), 'รับ/หักสะสม (บาท)', formatCurrency(sum.received), 'คืนแล้ว (บาท)', formatCurrency(sum.refunded), 'คงเหลือสุทธิ (บาท)', formatCurrency(sum.netBalance)].map(csvEscape).join(','));
+      lines.push([]);
+      lines.push(['บรรทัดที่', 'วันที่', 'ประเภทรายการ', 'ยอดรับ/หัก (บาท)', 'ยอดจ่ายคืน (บาท)', 'วิธีรับ/จ่ายเงิน', 'ลายมือชื่อผู้รับเงิน', 'เอกสารอ้างอิง / หมายเหตุ'].map(csvEscape).join(','));
+
+      recordedRows.forEach((r) => {
+        const amt = parseNum(r.amount);
+        const isRefund = (r.type || '').includes('คืน');
+        lines.push([
+          r.lineNo,
+          r.date,
+          r.type,
+          isRefund ? '' : formatCurrency(amt),
+          isRefund ? formatCurrency(amt) : '',
+          r.method,
+          r.receiverSign,
+          r.remark
+        ].map(csvEscape).join(','));
+      });
+
+      const bom = '\uFEFF';
+      const blob = new Blob([bom + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const safeName = (rec.employee.fullName || 'พนักงาน').replace(/\s+/g, '_');
+      a.href = url;
+      a.download = `รายการรับจ่ายค้ำประกัน_${safeName}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('ดึงไฟล์รายการรับ-จ่ายรายบุคคล (.csv) เรียบร้อยแล้ว', 'success');
+    }
+
+    // =========================================================================
+    // 4. HTML ESCAPING & TEMPLATE RENDERERS
+    // =========================================================================
+    function esc(str) {
+      return String(str === undefined || str === null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Reusable Thai Buddhist Date Input with Calendar Picker
+    function renderThaiDateControl({ value, onInputJs, onPickJs, placeholder = '', widthClass = 'w-36', isTableCell = false, ariaLabel = 'เลือกวันที่' }) {
+      const hasVal = Boolean(value && String(value).trim());
+      const isoVal = thaiDateToIso(value);
+      const wrapClasses = isTableCell
+        ? `thai-date-wrap w-full justify-between gap-0.5 ${hasVal ? '' : 'is-empty-cell'}`
+        : `thai-date-wrap ${widthClass} justify-between gap-1`;
+      const inputClasses = isTableCell
+        ? 'table-cell-input flex-1 min-w-0 text-center text-xs px-1'
+        : 'form-line-input flex-1 min-w-0 text-center font-medium pr-1';
+
+      return `
+        <span class="${wrapClasses}">
+          <input type="text" value="${esc(value)}" oninput="${onInputJs}" placeholder="${esc(placeholder)}" aria-label="${esc(ariaLabel)}" class="${inputClasses}" />
+          <span class="thai-date-picker-btn" title="เลือกวันที่จากปฏิทิน (แปลงเป็น พ.ศ. อัตโนมัติ)">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <input type="date" value="${esc(isoVal)}" onchange="${onPickJs}" aria-label="ปฏิทิน${esc(ariaLabel)}" class="thai-date-native" />
+          </span>
+        </span>
+      `;
+    }
+
+    function renderTopNav() {
+      const rec = getCurrentRecord();
+      const activeAdminsCount = state.admins.filter((a) => a.active).length;
+      const savedStatusText = rec.lastSavedAt || state.lastSavedBanner;
+
+      return `
+        <header class="no-print sticky top-0 z-30 shadow-md border-b-2 ktd-gold-border" style="background-color: var(--ktd-navy);">
+          <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <!-- Brand & Current Employee Selector -->
+            <div class="flex items-center gap-3 min-w-0">
+              <img src="${esc(state.company.logo)}" alt="โลโก้บริษัท" class="w-11 h-11 rounded-full object-contain bg-white/95 p-0.5 border-2 ktd-gold-border shrink-0" />
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-prompt font-bold text-white text-sm sm:text-base truncate">${esc(state.company.name)}</span>
+                  <span class="ktd-gold-badge text-[11px] font-bold px-2 py-0.5 rounded-full">KTD SYSTEM</span>
+                  ${state.isAdminLoggedIn
+                    ? `<span class="bg-emerald-500/20 text-emerald-200 border border-emerald-400/50 text-[11px] px-2 py-0.5 rounded-full font-medium">Admin Mode (${activeAdminsCount} ท่าน)</span>`
+                    : `<span class="bg-slate-700/80 text-slate-200 border border-slate-500/50 text-[11px] px-2 py-0.5 rounded-full">โหมดผู้ใช้งานทั่วไป</span>`
+                  }
+                </div>
+                <p class="text-xs text-amber-200/90 truncate">${esc(state.company.address)}</p>
+              </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+              <button onclick="setActiveTab('form')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 ${
+                state.activeTab === 'form'
+                  ? 'ktd-gold-badge shadow'
+                  : 'bg-white/10 text-white hover:bg-white/20'
+              }">
+                <span>📝</span>
+                <span>แบบฟอร์ม 10 บรรทัด</span>
+              </button>
+
+              <button onclick="setActiveTab('report')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 ${
+                state.activeTab === 'report'
+                  ? 'ktd-gold-badge shadow'
+                  : 'bg-white/10 text-white hover:bg-white/20'
+              }">
+                <span>📊</span>
+                <span>รายงานรายบุคคล (เฉพาะที่มีบันทึก)</span>
+              </button>
+
+              <button onclick="setActiveTab('admin')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 ${
+                state.activeTab === 'admin'
+                  ? 'ktd-gold-badge shadow'
+                  : 'bg-white/10 text-white hover:bg-white/20'
+              }">
+                <span>🛡️</span>
+                <span>ผู้ดูแลระบบ (Admin)</span>
+              </button>
+            </nav>
+          </div>
+
+          <!-- Sub Action Bar: Employee Dropdown, Print Preview, CSV, New Record -->
+          <div class="bg-[#071633] border-t border-amber-500/30 px-3 sm:px-6 py-2">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap flex-1 min-w-[240px]">
+                <label for="employee-select" class="text-xs text-amber-200 font-medium shrink-0">เลือกรายชื่อพนักงาน:</label>
+                <select id="employee-select" onchange="selectRecord(this.value)" class="bg-white text-slate-900 text-xs sm:text-sm font-medium rounded-lg px-2.5 py-1.5 border border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-400 max-w-xs sm:max-w-md w-full">
+                  ${state.records.map((r) => {
+                    const s = calculateRecordSummary(r);
+                    return `<option value="${esc(r.id)}" ${r.id === rec.id ? 'selected' : ''}>${esc(r.label)} [บันทึก ${s.recordedCount} แถว | คงเหลือ ${formatCurrency(s.netBalance)} บ.]</option>`;
+                  }).join('')}
+                </select>
+                <button onclick="saveCurrentWork()" class="bg-amber-500 hover:bg-amber-400 text-[#0a1f44] text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow transition flex items-center gap-1.5 cursor-pointer">
+                  <span>💾</span>
+                  <span>บันทึกงาน</span>
+                </button>
+                <button onclick="downloadBackupJson()" class="bg-sky-700 hover:bg-sky-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition flex items-center gap-1 cursor-pointer" title="บันทึกไฟล์งานเก็บไว้ในเครื่อง (.json)">
+                  <span>📁</span>
+                  <span>บันทึกไฟล์ (.json)</span>
+                </button>
+                <label class="bg-indigo-700 hover:bg-indigo-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition flex items-center gap-1 cursor-pointer" title="เปิดไฟล์งาน (.json) ที่เคยบันทึกไว้">
+                  <span>📂</span>
+                  <span>เปิดไฟล์งาน</span>
+                  <input type="file" accept=".json,application/json" onchange="handleLoadBackupJson(event)" class="hidden" />
+                </label>
+                <button onclick="addNewEmployeeRecord()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition flex items-center gap-1 cursor-pointer">
+                  <span>➕</span>
+                  <span>สร้างแบบฟอร์มใหม่</span>
+                </button>
+                <button onclick="clearCurrentRecordEntries()" class="bg-white/10 hover:bg-white/20 text-amber-100 text-xs px-2.5 py-1.5 rounded-lg border border-white/15 transition cursor-pointer" title="ล้างหน้าจอเฉพาะใบนี้">
+                  <span>🧹 ล้างหน้าจอ</span>
+                </button>
+              </div>
+
+              <div class="flex items-center gap-2 flex-wrap">
+                ${savedStatusText ? `
+                  <span class="text-[11px] text-emerald-300 bg-emerald-950/60 border border-emerald-500/40 px-2.5 py-1 rounded-md">
+                    ✓ บันทึกล่าสุดเมื่อ ${esc(savedStatusText)}
+                  </span>
+                ` : ''}
+                <button onclick="openEmployeeLedgerModal()" class="bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition flex items-center gap-1 cursor-pointer">
+                  <span>📋</span>
+                  <span>ดึงรายการรับ-จ่ายรายบุคคล</span>
+                </button>
+                <button onclick="exportCSV()" class="bg-teal-700 hover:bg-teal-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition flex items-center gap-1 cursor-pointer">
+                  <span>📥</span>
+                  <span>ส่งออก CSV / Excel</span>
+                </button>
+                <button onclick="openPrintPreviewModal()" class="ktd-gold-badge hover:brightness-105 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow transition flex items-center gap-1.5 cursor-pointer">
+                  <span>🖨️</span>
+                  <span>พิมพ์หน้าจอก่อนพิมพ์ (A4)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </header>
+      `;
+    }
+
+    function renderStatusNotificationBar(rec) {
+      const sum = calculateRecordSummary(rec);
+      const toneStyles = {
+        emerald: 'bg-emerald-50 border-emerald-400 text-emerald-900',
+        amber: 'bg-amber-50 border-amber-400 text-amber-950',
+        rose: 'bg-rose-50 border-rose-400 text-rose-950',
+        teal: 'bg-teal-50 border-teal-400 text-teal-950',
+        slate: 'bg-slate-100 border-slate-300 text-slate-800'
+      };
+      const badgeStyles = {
+        emerald: 'bg-emerald-600 text-white',
+        amber: 'bg-amber-500 text-slate-950',
+        rose: 'bg-rose-600 text-white',
+        teal: 'bg-teal-600 text-white',
+        slate: 'bg-slate-600 text-white'
+      };
+      const iconMap = {
+        emerald: '✅',
+        amber: '🔔',
+        rose: '🚨',
+        teal: '🎉',
+        slate: 'ℹ️'
+      };
+      const tone = sum.badgeTone || 'slate';
+
+      return `
+        <div class="no-print mx-auto w-full max-w-[1400px] mb-3 rounded-xl border-l-4 px-4 py-2.5 shadow-sm flex flex-wrap items-center justify-between gap-2.5 ${toneStyles[tone]}">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="text-lg shrink-0">${iconMap[tone]}</span>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${badgeStyles[tone]}">${esc(sum.statusLabel)}</span>
+                <span class="font-bold text-xs sm:text-sm truncate">${esc(rec.employee.fullName || rec.label)}</span>
+              </div>
+              <div class="text-xs opacity-90 mt-0.5">
+                ${esc(sum.statusDetail)} • รับ/หักสะสม: <strong>${formatCurrency(sum.received)} บ.</strong> | จ่ายคืน: <strong>${formatCurrency(sum.refunded)} บ.</strong> | คงเหลือสุทธิ: <strong>${formatCurrency(sum.netBalance)} บ.</strong>
+              </div>
+            </div>
+          </div>
+          <button onclick="openEmployeeLedgerModal()" class="bg-white/90 hover:bg-white text-slate-900 border border-slate-300 text-xs font-bold px-3 py-1.5 rounded-lg shadow-xs transition flex items-center gap-1.5 shrink-0 cursor-pointer">
+            <span>📋</span>
+            <span>ดึงรายการรับ-จ่าย (${sum.recordedCount})</span>
+          </button>
+        </div>
+      `;
+    }
+
+    function renderFormDocument(rec, options = {}) {
+      const { isReportMode = false } = options;
+      const sum = calculateRecordSummary(rec);
+      const savedStatusText = rec.lastSavedAt || state.lastSavedBanner;
+
+      // Always keep all 10 rows intact; rows without data remain clean empty lines
+      const visibleRows = rec.rows.map((row, idx) => ({ row, idx }));
+
+      const typeOptions = [
+        '',
+        'รับเงินค้ำประกัน',
+        'หักเงินค้ำประกัน',
+        'คืนเงินค้ำประกัน',
+        'หักค่าเสียหาย/ค่าปรับ',
+        'ปรับยอดยกมา'
+      ];
+
+      const methodOptions = [
+        '',
+        'เงินสด',
+        'โอน',
+        'หักเงินเดือน'
+      ];
+
+      return `
+        <article class="a4-sheet mx-auto w-full max-w-[1400px] min-h-[1123px] flex flex-col justify-between rounded-xl shadow-xl border-2 ktd-gold-border p-4 sm:p-7 transition-all" style="background-color: var(--ktd-sheet-bg); color: var(--ktd-text);">
+          <!-- Document Header matching KTD Form (Enhanced Luxury Style) -->
+          <div class="ktd-header-banner rounded-xl p-4 sm:p-5 text-white mb-3.5 border border-amber-300/60">
+            <div class="relative z-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left flex-1 min-w-0">
+                <div class="relative shrink-0">
+                  <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-amber-500 via-yellow-200 to-amber-500 opacity-85 blur-[2px]"></div>
+                  <img src="${esc(state.company.logo)}" alt="โลโก้บริษัท" class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-1.5 object-contain border-2 border-amber-200 shadow-lg" />
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-amber-300/95 font-semibold mb-0.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-300"></span>
+                    <span>KIAT TRADING CO., LTD.</span>
+                  </div>
+                  <h1 class="font-prompt text-xl sm:text-2xl font-bold tracking-wide text-amber-100 drop-shadow leading-tight">
+                    ${esc(state.company.name)}
+                  </h1>
+                  <p class="text-xs sm:text-sm text-slate-100/95 mt-1 leading-snug">
+                    ที่อยู่: ${esc(state.company.address)}
+                  </p>
+                  <div class="mt-2.5 inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full ktd-gold-badge font-prompt font-extrabold text-base sm:text-xl shadow-md border border-amber-100/80 tracking-wide">
+                    <span>✦</span>
+                    <span>${esc(state.company.docTitle)}</span>
+                    <span>✦</span>
+                  </div>
+                </div>
+              </div>
+              <div class="text-center sm:text-right text-xs text-amber-100 shrink-0">
+                <div class="border border-amber-300/65 rounded-xl px-4 py-2 bg-gradient-to-b from-white/15 to-black/35 backdrop-blur-xs shadow-inner leading-snug">
+                  <div class="text-[10px] tracking-wider text-amber-300 uppercase font-semibold">Form Document</div>
+                  <div class="font-prompt font-bold text-sm text-white mt-0.5">KTD-HR-01</div>
+                  <div class="h-px bg-amber-300/40 my-1"></div>
+                  <div class="text-[11px] text-amber-100/95 font-medium">คุมเงินค้ำประกันรายบุคคล</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Preparation Row & Quick Typography Controls -->
+          <div class="flex flex-wrap justify-between items-center gap-2 px-3 py-1.5 mb-3 rounded-md border border-amber-300/70 bg-amber-50/40 text-xs">
+            <div class="flex items-center gap-1.5">
+              <span class="font-semibold shrink-0">วันที่จัดทำ:</span>
+              ${renderThaiDateControl({
+                value: rec.docDate,
+                onInputJs: "updateField('docDate', this.value)",
+                onPickJs: "handleFieldDatePick('docDate', this.value)",
+                placeholder: '02/12/2569',
+                widthClass: 'w-36 text-xs',
+                ariaLabel: 'วันที่จัดทำ'
+              })}
+            </div>
+
+            <!-- Quick Text Color & Font Size Adjuster (Hidden on Print) -->
+            <div class="no-print flex items-center gap-2 bg-white/90 border border-slate-200 rounded-lg px-2 py-0.5 shadow-2xs">
+              <label class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-600 cursor-pointer" title="เปลี่ยนสีตัวอักษรในแบบฟอร์ม">
+                <span>🎨 สีตัวอักษร:</span>
+                <input type="color" value="${esc(state.theme.textColor || '#111827')}" oninput="updateQuickTypography('textColor', this.value)" class="w-5 h-5 rounded cursor-pointer border-0 bg-transparent p-0" />
+              </label>
+              <span class="text-slate-300">|</span>
+              <label class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-600">
+                <span>🔠 ขนาดตัวอักษร:</span>
+                <select onchange="updateQuickTypography('fontScale', this.value)" class="bg-slate-50 border border-slate-300 rounded px-1.5 py-0.5 text-[11px] font-bold text-slate-800 focus:outline-none">
+                  <option value="0.9" ${(state.theme.fontScale || '1') === '0.9' ? 'selected' : ''}>เล็ก (90%)</option>
+                  <option value="0.95" ${(state.theme.fontScale || '1') === '0.95' ? 'selected' : ''}>ค่อนข้างเล็ก (95%)</option>
+                  <option value="1" ${(state.theme.fontScale || '1') === '1' ? 'selected' : ''}>ปกติ (100%)</option>
+                  <option value="1.06" ${(state.theme.fontScale || '1') === '1.06' ? 'selected' : ''}>ใหญ่ (106%)</option>
+                  <option value="1.12" ${(state.theme.fontScale || '1') === '1.12' ? 'selected' : ''}>ใหญ่มาก (112%)</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="flex items-center gap-1.5">
+              <span class="font-semibold shrink-0">ผู้จัดทำ:</span>
+              <input type="text" value="${esc(rec.preparedBy || '')}" oninput="updateField('preparedBy', this.value)" placeholder="ระบุชื่อผู้จัดทำ / แผนก" class="form-line-input text-xs py-0.5 w-44 sm:w-52" />
+            </div>
+          </div>
+
+          <!-- Section 1: ข้อมูลพนักงาน -->
+          <section class="mb-3.5 border border-slate-300 rounded-lg overflow-hidden">
+            <div class="ktd-section-title px-3 py-1.5 font-prompt font-bold text-sm flex items-center justify-between">
+              <span>1. ข้อมูลพนักงาน</span>
+              <span class="ktd-section-sub text-[11px] font-normal">Employee Information</span>
+            </div>
+            <div class="p-3 space-y-2.5 text-sm">
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5">
+                <div class="md:col-span-5 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">ชื่อ - นามสกุล:</span>
+                  <input type="text" value="${esc((rec.employee && rec.employee.fullName) || '')}" oninput="updateField('employee.fullName', this.value); renderEmployeeSelectOnly();" placeholder="ระบุชื่อและนามสกุล" class="form-line-input flex-1 min-w-0 font-medium" />
+                </div>
+                <div class="md:col-span-3 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">ชื่อเล่น:</span>
+                  <input type="text" value="${esc((rec.employee && rec.employee.nickname) || '')}" oninput="updateField('employee.nickname', this.value)" placeholder="ชื่อเล่น" class="form-line-input flex-1 min-w-0" />
+                </div>
+                <div class="md:col-span-4 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">ทะเบียนรถ:</span>
+                  <input type="text" value="${esc((rec.employee && rec.employee.carPlate) || '')}" oninput="updateField('employee.carPlate', this.value)" placeholder="เช่น กข-1234 นครสวรรค์" class="form-line-input flex-1 min-w-0" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5">
+                <div class="md:col-span-4 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">ตำแหน่ง:</span>
+                  <input type="text" value="${esc((rec.employee && rec.employee.position) || '')}" oninput="updateField('employee.position', this.value)" placeholder="ระบุตำแหน่งงาน" class="form-line-input flex-1 min-w-0" />
+                </div>
+                <div class="md:col-span-4 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">วันที่เริ่มงาน:</span>
+                  ${renderThaiDateControl({
+                    value: (rec.employee && rec.employee.startDate) || '',
+                    onInputJs: "updateField('employee.startDate', this.value)",
+                    onPickJs: "handleFieldDatePick('employee.startDate', this.value)",
+                    placeholder: 'วว/ดด/พศ',
+                    widthClass: 'flex-1 min-w-[132px]',
+                    ariaLabel: 'วันที่เริ่มงาน'
+                  })}
+                </div>
+                <div class="md:col-span-4 flex items-center gap-1.5">
+                  <span class="font-semibold shrink-0">วันที่ลาออก:</span>
+                  ${renderThaiDateControl({
+                    value: (rec.employee && rec.employee.resignDate) || '',
+                    onInputJs: "updateField('employee.resignDate', this.value)",
+                    onPickJs: "handleFieldDatePick('employee.resignDate', this.value)",
+                    placeholder: 'วว/ดด/พศ (ถ้ามี)',
+                    widthClass: 'flex-1 min-w-[132px]',
+                    ariaLabel: 'วันที่ลาออก'
+                  })}
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1.5">
+                <span class="font-semibold shrink-0">สาเหตุที่ลาออก:</span>
+                <input type="text" value="${esc((rec.employee && rec.employee.resignReason) || '')}" oninput="updateField('employee.resignReason', this.value)" placeholder="ระบุสาเหตุที่ลาออก (กรณีพ้นสภาพพนักงาน)" class="form-line-input flex-1" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 2: รายละเอียดวงเงินค้ำประกัน -->
+          <section class="mb-3.5 border border-slate-300 rounded-lg overflow-hidden">
+            <div class="ktd-section-title px-3 py-1.5 font-prompt font-bold text-sm flex items-center justify-between">
+              <span>2. รายละเอียดวงเงินค้ำประกัน</span>
+              <span class="ktd-section-sub text-[11px] font-normal">Guarantee Deposit Details</span>
+            </div>
+            <div class="p-3 space-y-2.5 text-sm">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-semibold">ยอดวงเงินค้ำประกันทั้งหมด:</span>
+                <input type="text" value="${esc(rec.guarantee.totalAmount)}" oninput="this.value = formatCommaInput(this.value); updateField('guarantee.totalAmount', this.value)" placeholder="0" class="form-line-input w-40 text-right font-bold text-base" />
+                <span class="font-semibold">บาท</span>
+              </div>
+
+              <div class="space-y-2 pt-1">
+                <div class="font-semibold text-xs uppercase tracking-wider text-slate-600">รูปแบบการจ่าย:</div>
+                <div class="flex flex-col gap-2 pl-1">
+                  <label class="inline-flex items-center gap-2 cursor-pointer">
+                    <input type="radio" name="payMode_${rec.id}" value="cash_once" ${rec.guarantee.paymentMode === 'cash_once' ? 'checked' : ''} onchange="updateField('guarantee.paymentMode', 'cash_once'); render();" class="w-4 h-4 accent-[#0a1f44]" />
+                    <span>จ่ายเงินสดเต็มจำนวนครั้งเดียว</span>
+                  </label>
+
+                  <div class="flex flex-wrap items-center gap-2">
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="payMode_${rec.id}" value="installment" ${rec.guarantee.paymentMode === 'installment' ? 'checked' : ''} onchange="updateField('guarantee.paymentMode', 'installment'); render();" class="w-4 h-4 accent-[#0a1f44]" />
+                      <span>ทยอยหักจากเงินเดือน งวดละ</span>
+                    </label>
+                    <input type="text" value="${esc(rec.guarantee.installmentAmount)}" oninput="this.value = formatCommaInput(this.value); updateField('guarantee.installmentAmount', this.value)" placeholder="0" class="form-line-input w-28 text-right font-medium" />
+                    <span>บาท</span>
+                    <span>รวม</span>
+                    <input type="text" value="${esc(rec.guarantee.installmentCount)}" oninput="updateField('guarantee.installmentCount', this.value)" placeholder="0" class="form-line-input w-16 text-center font-medium" />
+                    <span>งวด</span>
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-2">
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="payMode_${rec.id}" value="other" ${rec.guarantee.paymentMode === 'other' ? 'checked' : ''} onchange="updateField('guarantee.paymentMode', 'other'); render();" class="w-4 h-4 accent-[#0a1f44]" />
+                      <span>อื่น ๆ:</span>
+                    </label>
+                    <input type="text" value="${esc(rec.guarantee.otherText)}" oninput="updateField('guarantee.otherText', this.value)" placeholder="ระบุรายละเอียดเพิ่มเติม..." class="form-line-input flex-1 min-w-[220px]" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 3: ตารางบันทึกรับ – คืนเงินค้ำประกัน -->
+          <section class="mb-3.5 border border-slate-300 rounded-lg overflow-hidden">
+            <div class="ktd-section-title px-3 py-1.5 font-prompt font-bold text-sm flex flex-wrap items-center justify-between gap-2">
+              <span>3. ตารางบันทึกรับ – คืนเงินค้ำประกัน</span>
+              <span class="ktd-section-sub text-xs font-normal">
+                ${isReportMode
+                  ? `บันทึกแล้ว ${sum.recordedCount} จาก 10 บรรทัด (แถวว่างไม่แสดงข้อความ)`
+                  : `บันทึกแล้ว ${sum.recordedCount} จาก 10 บรรทัด`
+                }
+              </span>
+            </div>
+
+            <div class="overflow-x-auto w-full">
+              <table class="w-full border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr style="background-color: var(--ktd-section-bg); color: var(--ktd-section-text);">
+                    <th class="border border-slate-400 px-1.5 py-2 w-11 text-center align-middle font-bold">ที่</th>
+                    <th class="border border-slate-400 px-2 py-2 w-44 min-w-[152px] text-center align-middle font-bold">วันที่</th>
+                    <th class="border border-slate-400 px-2.5 py-2 min-w-[235px] text-center align-middle font-bold leading-snug">
+                      <div>รายการ</div>
+                      <div class="text-[11px] font-normal opacity-90 mt-0.5">(รับค้ำประกัน / หัก / คืนเงินค้ำประกัน)</div>
+                    </th>
+                    <th class="border border-slate-400 px-2 py-2 w-32 min-w-[116px] text-center align-middle font-bold leading-snug">
+                      <div>จำนวนเงิน</div>
+                      <div class="text-[11px] font-normal opacity-90 mt-0.5">(บาท)</div>
+                    </th>
+                    <th class="border border-slate-400 px-2 py-2 w-40 min-w-[144px] text-center align-middle font-bold leading-snug">
+                      <div>วิธีรับเงิน</div>
+                      <div class="text-[11px] font-normal opacity-90 mt-0.5">เงินสด/โอน/หักเงินเดือน</div>
+                    </th>
+                    <th class="border border-slate-400 px-2 py-2 w-40 min-w-[144px] text-center align-middle font-bold leading-snug">
+                      <div>ลายมือชื่อผู้รับเงิน</div>
+                    </th>
+                    <th class="border border-slate-400 px-2.5 py-2 min-w-[180px] text-center align-middle font-bold leading-snug">
+                      <div>เอกสารอ้างอิง /</div>
+                      <div class="text-[11px] font-normal opacity-90 mt-0.5">หมายเหตุ</div>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${visibleRows.map(({ row, idx }) => {
+                    const hasMethod = Boolean(row.method && row.method.trim());
+                    return `
+                      <tr class="hover:bg-amber-50/20">
+                        <td class="border border-slate-300 px-1.5 py-1 text-center font-semibold">${idx + 1}</td>
+                        <td class="border border-slate-300 p-1">
+                          ${renderThaiDateControl({
+                            value: row.date,
+                            onInputJs: `updateTableRow(${idx}, 'date', this.value)`,
+                            onPickJs: `handleTableDatePick(${idx}, this.value)`,
+                            isTableCell: true,
+                            ariaLabel: `วันที่แถวที่ ${idx + 1}`
+                          })}
+                        </td>
+                        <td class="border border-slate-300 p-1">
+                          <input list="list-type-${rec.id}-${idx}" type="text" value="${esc(row.type)}" oninput="updateTableRow(${idx}, 'type', this.value)" onchange="updateTableRow(${idx}, 'type', this.value); updateLiveSummaryUI();" aria-label="รายการแถวที่ ${idx + 1}" class="table-cell-input" />
+                          <datalist id="list-type-${rec.id}-${idx}">
+                            ${typeOptions.filter(Boolean).map((opt) => `<option value="${esc(opt)}"></option>`).join('')}
+                          </datalist>
+                        </td>
+                        <td class="border border-slate-300 p-1">
+                          <input type="text" value="${esc(row.amount)}" oninput="updateTableRow(${idx}, 'amount', this.value)" aria-label="จำนวนเงินแถวที่ ${idx + 1}" class="table-cell-input text-right font-semibold" />
+                        </td>
+                        <td class="border border-slate-300 p-1">
+                          <select onchange="updateTableRow(${idx}, 'method', this.value)" aria-label="วิธีรับเงินแถวที่ ${idx + 1}" class="table-cell-input text-center text-xs ${hasMethod ? '' : 'clean-select-empty'}">
+                            ${methodOptions.map((m) => `<option value="${esc(m)}" ${row.method === m ? 'selected' : ''}>${esc(m)}</option>`).join('')}
+                          </select>
+                        </td>
+                        <td class="border border-slate-300 p-1">
+                          <input type="text" value="${esc(row.receiverSign)}" oninput="updateTableRow(${idx}, 'receiverSign', this.value)" aria-label="ลายมือชื่อผู้รับเงินแถวที่ ${idx + 1}" class="table-cell-input text-center" />
+                        </td>
+                        <td class="border border-slate-300 p-1">
+                          <input type="text" value="${esc(row.remark)}" oninput="updateTableRow(${idx}, 'remark', this.value)" aria-label="เอกสารอ้างอิงหรือหมายเหตุแถวที่ ${idx + 1}" class="table-cell-input" />
+                        </td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Section 4: ส่วนการคืนเงินค้ำประกันเมื่อพนักงานลาออก -->
+          <section class="mb-3.5 border border-slate-300 rounded-lg overflow-hidden">
+            <div class="ktd-section-title px-3 py-1.5 font-prompt font-bold text-sm flex items-center justify-between">
+              <span>4. ส่วนการคืนเงินค้ำประกันเมื่อพนักงานลาออก</span>
+              <span class="ktd-section-sub text-[11px] font-normal">Deposit Refund Upon Resignation</span>
+            </div>
+            <div class="p-3.5 space-y-3 text-sm">
+              <div class="leading-relaxed">
+                <span>ข้าพเจ้า</span>
+                <input type="text" value="${esc(rec.refundSection.receiverName)}" oninput="updateField('refundSection.receiverName', this.value)" placeholder="ระบุชื่อ-นามสกุลผู้รับเงินคืน" class="form-line-input w-56 sm:w-64 font-medium mx-1" />
+                <span>ได้รับเงินค้ำประกันคืนจำนวน</span>
+                <input type="text" value="${esc(rec.refundSection.refundAmount)}" oninput="this.value = formatCommaInput(this.value); updateField('refundSection.refundAmount', this.value)" placeholder="0" class="form-line-input w-32 text-right font-bold mx-1" />
+                <span>บาท</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4 leading-relaxed">
+                <span>เป็น</span>
+                <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                  <input type="radio" name="refundMethod_${rec.id}" value="cash" ${rec.refundSection.refundMethod === 'cash' ? 'checked' : ''} onchange="updateField('refundSection.refundMethod', 'cash')" class="w-4 h-4 accent-[#0a1f44]" />
+                  <span>เงินสด</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                  <input type="radio" name="refundMethod_${rec.id}" value="transfer" ${rec.refundSection.refundMethod === 'transfer' ? 'checked' : ''} onchange="updateField('refundSection.refundMethod', 'transfer')" class="w-4 h-4 accent-[#0a1f44]" />
+                  <span>เงินโอน</span>
+                </label>
+                <span class="font-medium text-slate-700">และได้รับเงินครบถ้วนเรียบร้อยแล้ว</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 text-center">
+                <div class="p-2.5 rounded-lg border border-dashed border-slate-400 bg-slate-50/50 space-y-2">
+                  <div class="flex items-center justify-center gap-1.5">
+                    <span>ลงชื่อ</span>
+                    <input type="text" value="${esc(rec.refundSection.receiverSignature)}" oninput="updateField('refundSection.receiverSignature', this.value)" placeholder="ลายมือชื่อผู้รับเงินคืน" class="form-line-input w-44 text-center" />
+                    <span>ผู้รับเงินคืน</span>
+                  </div>
+                  <div class="flex items-center justify-center gap-1.5 text-xs">
+                    <span>วันที่</span>
+                    ${renderThaiDateControl({
+                      value: rec.refundSection.receiverDate,
+                      onInputJs: "updateField('refundSection.receiverDate', this.value)",
+                      onPickJs: "handleFieldDatePick('refundSection.receiverDate', this.value)",
+                      placeholder: 'วว/ดด/พศ',
+                      widthClass: 'w-36',
+                      ariaLabel: 'วันที่ผู้รับเงินคืน'
+                    })}
+                  </div>
+                </div>
+
+                <div class="p-2.5 rounded-lg border border-dashed border-slate-400 bg-slate-50/50 space-y-2">
+                  <div class="flex items-center justify-center gap-1.5">
+                    <span>ลงชื่อ</span>
+                    <input type="text" value="${esc(rec.refundSection.payerSignature)}" oninput="updateField('refundSection.payerSignature', this.value)" placeholder="ลายมือชื่อผู้จ่ายเงินคืน" class="form-line-input w-44 text-center" />
+                    <span>ผู้จ่ายเงินค้ำประกันคืน</span>
+                  </div>
+                  <div class="flex items-center justify-center gap-1.5 text-xs">
+                    <span>วันที่</span>
+                    ${renderThaiDateControl({
+                      value: rec.refundSection.payerDate,
+                      onInputJs: "updateField('refundSection.payerDate', this.value)",
+                      onPickJs: "handleFieldDatePick('refundSection.payerDate', this.value)",
+                      placeholder: 'วว/ดด/พศ',
+                      widthClass: 'w-36',
+                      ariaLabel: 'วันที่ผู้จ่ายเงินคืน'
+                    })}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 5: หมายเหตุ / บันทึกเพิ่มเติม -->
+          <section class="border border-slate-300 rounded-lg overflow-hidden">
+            <div class="ktd-section-title px-3 py-1.5 font-prompt font-bold text-sm flex items-center justify-between">
+              <span>5. หมายเหตุ / บันทึกเพิ่มเติม</span>
+              <span class="ktd-section-sub text-[11px] font-normal">Remarks & Additional Notes</span>
+            </div>
+            <div class="p-3">
+              <textarea rows="2" oninput="updateField('notes', this.value)" placeholder="บันทึกหมายเหตุเพิ่มเติมหรือข้อตกลงพิเศษ..." class="w-full form-line-input resize-none leading-relaxed">${esc(rec.notes)}</textarea>
+            </div>
+          </section>
+
+          <!-- Bottom Save Work Action Bar (Hidden on Print) -->
+          <div class="no-print mt-4 pt-3.5 border-t border-amber-300/80 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-xs text-slate-600">
+              ${savedStatusText
+                ? `<span class="text-emerald-700 font-semibold">✓ บันทึกล่าสุดเมื่อ ${esc(savedStatusText)}</span>`
+                : `<span>กดปุ่ม <strong>"บันทึกงาน"</strong> เพื่อบันทึกข้อมูลพนักงานและอัปเดตรายการในระบบ</span>`
+              }
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <button onclick="clearCurrentRecordEntries()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition cursor-pointer">
+                🧹 ล้างหน้าจอ
+              </button>
+              <button onclick="addNewEmployeeRecord()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg shadow transition cursor-pointer">
+                ➕ สร้างแบบฟอร์มใหม่
+              </button>
+              <button onclick="downloadBackupJson()" class="bg-sky-700 hover:bg-sky-600 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg shadow transition flex items-center gap-1.5 cursor-pointer">
+                <span>📁</span>
+                <span>บันทึกไฟล์ (.json)</span>
+              </button>
+              <button onclick="saveCurrentWork()" class="ktd-header-banner text-amber-200 hover:brightness-110 text-xs sm:text-sm font-bold px-5 py-2 rounded-lg shadow-md border border-amber-400 transition flex items-center gap-1.5 cursor-pointer">
+                <span>💾</span>
+                <span>บันทึกงาน</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderReportView() {
+      const rec = getCurrentRecord();
+      const sum = calculateRecordSummary(rec);
+      const recordedRowsCount = rec.rows.filter(isRowRecorded).length;
+
+      // Aggregate across all employees for quick overview
+      const allSummary = state.records.reduce((acc, r) => {
+        const s = calculateRecordSummary(r);
+        acc.received += s.received;
+        acc.refunded += s.refunded;
+        acc.net += s.netBalance;
+        acc.rows += s.recordedCount;
+        return acc;
+      }, { received: 0, refunded: 0, net: 0, rows: 0 });
+
+      return `
+        <article class="a4-sheet mx-auto w-full max-w-[1400px] min-h-[1123px] flex flex-col justify-between rounded-xl shadow-xl border-2 ktd-gold-border p-4 sm:p-7 transition-all" style="background-color: var(--ktd-sheet-bg); color: var(--ktd-text);">
+          <!-- Document Header matching KTD Form (Enhanced Luxury Style) -->
+          <div class="no-print bg-white rounded-xl shadow-md border-2 ktd-gold-border p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div>
+              <h2 class="font-prompt text-lg sm:text-xl font-bold flex items-center gap-2" style="color: var(--ktd-navy);">
+                <span>📊</span>
+                <span>มุมมองรายงานการรับ-จ่ายเงินค้ำประกัน รายบุคคล</span>
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                แสดงตารางครบ 10 บรรทัดตามแบบฟอร์ม โดยแสดงข้อความเฉพาะรายการที่มีการบันทึกจริง (${recordedRowsCount} รายการ) และคงบรรทัดว่างไว้ตามเดิม
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button onclick="openEmployeeLedgerModal()" class="bg-amber-500 hover:bg-amber-400 text-[#0a1f44] text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg shadow transition flex items-center gap-1.5 cursor-pointer">
+                <span>📋</span>
+                <span>ดึงรายการรับ-จ่ายของพนักงาน</span>
+              </button>
+              <button onclick="setActiveTab('form')" class="bg-slate-800 hover:bg-slate-700 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition cursor-pointer">
+                ✏️ กลับไปแก้ไขแบบฟอร์มเต็ม
+              </button>
+            </div>
+          </div>
+
+          <!-- Status Notification Banner for Selected Employee -->
+          ${renderStatusNotificationBar(rec)}
+
+          <!-- KPI Summary Cards for Selected Employee & All Employees -->
+          <div class="no-print grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="bg-white rounded-xl p-4 shadow border-l-4 border-[#0a1f44]">
+              <div class="text-xs text-slate-500 font-medium">พนักงานที่กำลังดูรายงาน</div>
+              <div class="font-prompt font-bold text-base text-slate-900 mt-1 truncate">${esc(rec.employee.fullName || rec.label)}</div>
+              <div class="text-xs text-amber-700 mt-0.5">ตำแหน่ง: ${esc(rec.employee.position || '-')}</div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 shadow border-l-4 border-emerald-600">
+              <div class="text-xs text-slate-500 font-medium">ยอดรับ / หักเงินค้ำประกัน (รายนี้)</div>
+              <div class="font-prompt font-bold text-xl text-emerald-700 mt-1">${formatCurrency(sum.received)} บาท</div>
+              <div class="text-xs text-slate-500 mt-0.5">รายการบันทึก ${recordedRowsCount} แถว</div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 shadow border-l-4 border-rose-600">
+              <div class="text-xs text-slate-500 font-medium">ยอดคืนเงินค้ำประกัน (รายนี้)</div>
+              <div class="font-prompt font-bold text-xl text-rose-700 mt-1">${formatCurrency(sum.refunded)} บาท</div>
+              <div class="text-xs text-slate-500 mt-0.5">คงเหลือสุทธิ: <strong class="text-slate-900">${formatCurrency(sum.netBalance)} บ.</strong></div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 shadow border-l-4 border-[#c89b2b]">
+              <div class="text-xs text-slate-500 font-medium">ยอดคงเหลือค้ำประกันรวมทุกท่าน</div>
+              <div class="font-prompt font-bold text-xl mt-1" style="color: var(--ktd-navy);">${formatCurrency(allSummary.net)} บาท</div>
+              <div class="text-xs text-slate-500 mt-0.5">รวม ${state.records.length} แฟ้ม (${allSummary.rows} รายการ)</div>
+            </div>
+          </div>
+
+          <!-- Individual Report Sheet (10 lines preserved, empty rows rendered cleanly without text) -->
+          ${renderFormDocument(rec, {
+            isReportMode: true
+          })}
+        </div>
+      `;
+    }
+
+    function renderAdminView() {
+      if (!state.isAdminLoggedIn) {
+        return `
+          <div class="max-w-2xl mx-auto px-4 py-10">
+            <div class="bg-white rounded-2xl shadow-xl border-2 ktd-gold-border overflow-hidden">
+              <div class="ktd-header-banner p-5 text-white text-center">
+                <img src="${esc(state.company.logo)}" alt="โลโก้ KTD" class="w-16 h-16 mx-auto rounded-full bg-white p-1 object-contain border-2 border-amber-300 mb-2" />
+                <h2 class="font-prompt text-xl font-bold text-amber-200">เข้าสู่ระบบผู้ดูแลระบบ (Admin Control Mode)</h2>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1">ป้องกันการแก้ไขข้อมูลบริษัท โลโก้ สีธีม และรายชื่อผู้ดูแลระบบ หากไม่ได้รับสิทธิ์</p>
+              </div>
+
+              <form onsubmit="handleAdminLogin(event)" class="p-6 space-y-4">
+                <div>
+                  <label for="admin-pin-input" class="block text-sm font-bold text-slate-800 mb-1.5">
+                    รหัสผ่านผู้ดูแลระบบ (Admin PIN)
+                  </label>
+                  <input id="admin-pin-input" type="password" value="${esc(state.loginPinInput)}" oninput="state.loginPinInput = this.value" placeholder="กรอกรหัสผ่าน Admin" class="w-full rounded-lg border-2 border-slate-300 focus:border-[#0a1f44] focus:outline-none px-3.5 py-2.5 text-sm font-medium" />
+                </div>
+
+                <div class="bg-amber-50 border border-amber-300 rounded-xl p-3.5 text-xs text-slate-700 space-y-1">
+                  <div class="font-bold text-amber-900">💡 คำแนะนำการใช้งานและตั้งรหัสผ่าน Admin:</div>
+                  <div>• รหัสผ่านเริ่มต้นของระบบคือ: <code class="bg-white px-2 py-0.5 rounded border border-amber-300 font-bold text-rose-700">ktd2569</code></div>
+                  <div>• เมื่อเข้าสู่ระบบแล้ว สามารถเปลี่ยนรหัสผ่านใหม่ เพิ่ม/ถอดถอนรายชื่อผู้ทำหน้าที่ Admin แก้ไขข้อมูลบริษัท เปลี่ยนโลโก้ และปรับสีพื้นหลัง/สีตัวอักษรได้ทันที</div>
+                </div>
+
+                <button type="submit" class="w-full ktd-header-banner text-amber-200 font-prompt font-bold py-2.5 rounded-xl shadow hover:brightness-110 transition cursor-pointer">
+                  🔐 เข้าสู่ระบบผู้ดูแลระบบ (Admin)
+                </button>
+              </form>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 py-6 space-y-6">
+          <!-- Admin Top Banner -->
+          <div class="ktd-header-banner rounded-2xl p-4 sm:p-5 text-white flex flex-wrap items-center justify-between gap-3 shadow-lg">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="ktd-gold-badge text-xs font-bold px-2.5 py-0.5 rounded-full">ADMIN ACTIVE</span>
+                <h2 class="font-prompt text-lg sm:text-xl font-bold text-amber-200">แผงควบคุมผู้ดูแลระบบ (Admin Control Panel)</h2>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-200 mt-1">จัดการรายชื่อผู้ดูแลระบบ ข้อมูลบริษัท โลโก้ และสีสันของแบบฟอร์ม KTD</p>
+            </div>
+
+            <div class="flex items-center gap-2 flex-wrap">
+              <button onclick="resetThemeToKTD()" class="bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-300/50 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition">
+                ↺ รีเซ็ตค่าเริ่มต้นตามแบบ KTD
+              </button>
+              <button onclick="handleAdminLogout()" class="bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition">
+                🔓 ออกจากระบบ Admin
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- 1. Admin Roster & Password Management -->
+            <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-5 space-y-4">
+              <h3 class="font-prompt text-base font-bold border-b pb-2 flex items-center gap-2" style="color: var(--ktd-navy);">
+                <span>👥</span>
+                <span>กำหนดผู้ที่ทำหน้าที่เป็น Admin และรหัสผ่าน</span>
+              </h3>
+
+              <div class="space-y-2 max-h-60 overflow-y-auto pr-1">
+                ${state.admins.map((adm) => `
+                  <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl border ${adm.active ? 'border-amber-300 bg-amber-50/40' : 'border-slate-200 bg-slate-50 opacity-70'}">
+                    <div class="min-w-0">
+                      <div class="font-semibold text-sm text-slate-900 truncate">${esc(adm.name)}</div>
+                      <div class="text-xs text-slate-500 truncate">${esc(adm.role)}</div>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <button onclick="handleToggleAdminActive('${esc(adm.id)}')" class="text-xs px-2.5 py-1 rounded-md font-medium ${adm.active ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-200 text-slate-700'}">
+                        ${adm.active ? 'ใช้งานอยู่' : 'ปิดสิทธิ์'}
+                      </button>
+                      <button onclick="handleRemoveAdmin('${esc(adm.id)}')" class="text-xs px-2 py-1 rounded-md bg-rose-100 text-rose-700 hover:bg-rose-200" title="ลบผู้ดูแล">
+                        ✕
+                      </button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="pt-2 border-t space-y-2">
+                <div class="text-xs font-bold text-slate-700">เพิ่มรายชื่อผู้ทำหน้าที่ Admin:</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <input id="new-admin-name" type="text" placeholder="ชื่อผู้รับผิดชอบ เช่น คุณสมศรี" class="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-[#0a1f44]" />
+                  <input id="new-admin-role" type="text" value="Admin ประจำระบบ" placeholder="ตำแหน่ง / บทบาท" class="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-[#0a1f44]" />
+                </div>
+                <button onclick="handleAddAdmin()" class="w-full bg-[#0a1f44] hover:bg-[#133168] text-white text-xs sm:text-sm font-semibold py-2 rounded-lg transition">
+                  + เพิ่มผู้ดูแลระบบ
+                </button>
+              </div>
+
+              <div class="pt-3 border-t space-y-2">
+                <label for="new-admin-pin" class="block text-xs font-bold text-slate-700">
+                  ตั้งรหัสผ่าน Admin ใหม่ (ปัจจุบัน: <span class="text-amber-700">${esc(adminPin)}</span>)
+                </label>
+                <div class="flex gap-2">
+                  <input id="new-admin-pin" type="text" placeholder="ระบุรหัสผ่านใหม่อย่างน้อย 4 ตัวอักษร" class="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-[#0a1f44]" />
+                  <button onclick="handleChangeAdminPin()" class="ktd-gold-badge font-bold text-xs sm:text-sm px-4 py-2 rounded-lg shadow">
+                    บันทึกรหัสผ่าน
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Company Details & Logo Upload -->
+            <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-5 space-y-4">
+              <h3 class="font-prompt text-base font-bold border-b pb-2 flex items-center gap-2" style="color: var(--ktd-navy);">
+                <span>🏢</span>
+                <span>แก้ไขข้อมูลบริษัท และเปลี่ยนโลโก้</span>
+              </h3>
+
+              <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <img src="${esc(state.company.logo)}" alt="โลโก้ปัจจุบัน" class="w-20 h-20 rounded-full object-contain bg-white p-1 border-2 ktd-gold-border shrink-0" />
+                <div class="space-y-2 flex-1 min-w-0">
+                  <div class="text-xs font-bold text-slate-700">เปลี่ยนโลโก้บริษัท:</div>
+                  <div class="flex flex-wrap gap-2">
+                    <label class="bg-[#0a1f44] hover:bg-[#133168] text-white text-xs font-semibold px-3 py-1.5 rounded-lg cursor-pointer transition">
+                      <span>📤 อัปโหลดรูปโลโก้</span>
+                      <input type="file" accept="image/*" onchange="handleLogoUpload(event)" class="hidden" />
+                    </label>
+                    <button onclick="resetLogoToDefault()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
+                      ↺ ใช้โลโก้ KTD เดิม
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5 text-sm">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">ชื่อบริษัท</label>
+                  <input type="text" value="${esc(state.company.name)}" oninput="updateCompanyInfo('name', this.value)" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:border-[#0a1f44]" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">ที่อยู่บริษัท</label>
+                  <input type="text" value="${esc(state.company.address)}" oninput="updateCompanyInfo('address', this.value)" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:border-[#0a1f44]" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">ชื่อหัวข้อเอกสาร</label>
+                  <input type="text" value="${esc(state.company.docTitle)}" oninput="updateCompanyInfo('docTitle', this.value)" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:border-[#0a1f44]" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Color Theme & Typography Customization -->
+          <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-5 space-y-4">
+            <h3 class="font-prompt text-base font-bold border-b pb-2 flex items-center gap-2" style="color: var(--ktd-navy);">
+              <span>🎨</span>
+              <span>ปรับแต่งสีพื้นหลัง สีกรอบหัวข้อ สีตัวอักษร และขนาดตัวอักษร (แบบเรียลไทม์)</span>
+            </h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีพื้นกรอบหัวข้อ (ทองเมทัลลิกอ่อน)</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.sectionBg || '#fbf5e4')}" oninput="updateThemeSetting('sectionBg', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.sectionBg || '#fbf5e4')}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีตัวอักษรในกรอบหัวข้อ</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.sectionTextColor || '#5c4006')}" oninput="updateThemeSetting('sectionTextColor', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.sectionTextColor || '#5c4006')}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีพื้นหลังกระดาษฟอร์ม</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.sheetBg)}" oninput="updateThemeSetting('sheetBg', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.sheetBg)}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีตัวอักษรหลัก</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.textColor)}" oninput="updateThemeSetting('textColor', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.textColor)}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">ขนาดตัวอักษรในแบบฟอร์ม</label>
+                <select onchange="updateThemeSetting('fontScale', this.value)" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800 focus:outline-none">
+                  <option value="0.9" ${(state.theme.fontScale || '1') === '0.9' ? 'selected' : ''}>เล็ก (90%)</option>
+                  <option value="0.95" ${(state.theme.fontScale || '1') === '0.95' ? 'selected' : ''}>ค่อนข้างเล็ก (95%)</option>
+                  <option value="1" ${(state.theme.fontScale || '1') === '1' ? 'selected' : ''}>ขนาดปกติ (100%)</option>
+                  <option value="1.06" ${(state.theme.fontScale || '1') === '1.06' ? 'selected' : ''}>ขนาดใหญ่ (106%)</option>
+                  <option value="1.12" ${(state.theme.fontScale || '1') === '1.12' ? 'selected' : ''}>ขนาดใหญ่มาก (112%)</option>
+                </select>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีพื้นหลังหน้าจอระบบ</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.pageBg || '#eef2f7')}" oninput="updateThemeSetting('pageBg', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.pageBg || '#eef2f7')}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีน้ำเงินกรมท่าหลัก</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.primaryColor)}" oninput="updateThemeSetting('primaryColor', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.primaryColor)}</span>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">สีทองเมทัลลิก / ขอบ</label>
+                <div class="flex items-center gap-2">
+                  <input type="color" value="${esc(state.theme.accentColor)}" oninput="updateThemeSetting('accentColor', this.value)" class="w-10 h-10 rounded cursor-pointer border-0 bg-transparent" />
+                  <span class="text-xs font-mono text-slate-600">${esc(state.theme.accentColor)}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2 flex justify-end">
+              <button onclick="deleteCurrentRecord()" class="bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-semibold px-3.5 py-2 rounded-lg transition">
+                🗑️ ลบใบทะเบียนพนักงานที่เลือกอยู่ปัจจุบัน
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderPrintPreviewModal() {
+      if (!state.showPrintPreviewModal) return '';
+      const rec = getCurrentRecord();
+
+      return `
+        <div class="no-print fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex flex-col">
+          <div class="bg-[#0a1f44] text-white px-4 sm:px-6 py-3 border-b-2 ktd-gold-border flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="font-prompt font-bold text-base sm:text-lg text-amber-200">
+                🖨️ ตัวอย่างก่อนพิมพ์หน้าจอ (A4 Print Preview)
+              </h3>
+              <p class="text-xs text-slate-200">ตรวจสอบความเรียบร้อยของข้อมูลและรูปแบบกระดาษ A4 แผ่นเดียวก่อนสั่งพิมพ์จริง</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="triggerActualPrint()" class="ktd-gold-badge font-bold text-xs sm:text-sm px-4 py-2 rounded-lg shadow hover:brightness-105 cursor-pointer">
+                🖨️ พิมพ์เอกสารทันที
+              </button>
+              <button onclick="closePrintPreviewModal()" class="bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg cursor-pointer">
+                ✕ ปิดหน้าต่าง
+              </button>
+            </div>
+          </div>
+
+          <div class="flex-1 overflow-y-auto p-3 sm:p-6 bg-slate-700/80">
+            ${renderFormDocument(rec, {
+              isReportMode: false
+            })}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderEmployeeLedgerModal() {
+      if (!state.showLedgerModal) return '';
+      const rec = getCurrentRecord();
+      const sum = calculateRecordSummary(rec);
+      const recordedRows = rec.rows
+        .map((row, idx) => ({ row, lineNo: idx + 1 }))
+        .filter(({ row }) => isRowRecorded(row));
+
+      return `
+        <div class="no-print fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6">
+          <div class="bg-white w-full max-w-4xl rounded-2xl shadow-2xl border-2 ktd-gold-border overflow-hidden flex flex-col max-h-[90vh]">
+            <!-- Modal Header -->
+            <div class="ktd-header-banner px-4 sm:px-6 py-3.5 text-white flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-prompt font-bold text-base sm:text-lg text-amber-200">
+                  📋 รายการรับ - จ่ายเงินค้ำประกันรายบุคคล
+                </h3>
+                <p class="text-xs text-slate-200">ดึงเฉพาะรายการที่มีการบันทึกจริงของพนักงานที่เลือก พร้อมสถานะการรับ-จ่าย</p>
+              </div>
+              <button onclick="closeEmployeeLedgerModal()" class="bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-lg cursor-pointer">
+                ✕ ปิดหน้าต่าง
+              </button>
+            </div>
+
+            <!-- Employee Selector & Status Summary -->
+            <div class="p-4 bg-slate-50 border-b border-slate-200 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2 flex-1 min-w-[240px]">
+                  <label class="text-xs font-bold text-slate-700 shrink-0">เลือกพนักงาน:</label>
+                  <select onchange="selectRecord(this.value)" class="bg-white text-slate-900 text-xs sm:text-sm font-semibold rounded-lg px-3 py-1.5 border border-amber-400 focus:outline-none w-full max-w-md">
+                    ${state.records.map((r) => {
+                      const s = calculateRecordSummary(r);
+                      return `<option value="${esc(r.id)}" ${r.id === rec.id ? 'selected' : ''}>${esc(r.label)} (${s.statusLabel})</option>`;
+                    }).join('')}
+                  </select>
+                </div>
+                <button onclick="exportEmployeeLedgerCSV()" class="bg-teal-700 hover:bg-teal-600 text-white text-xs font-bold px-3.5 py-2 rounded-lg shadow transition flex items-center gap-1.5 cursor-pointer">
+                  <span>📥</span>
+                  <span>ดาวน์โหลดรายการนี้ (.CSV)</span>
+                </button>
+              </div>
+
+              <!-- Status & Balances Grid -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <div class="text-slate-500">สถานะปัจจุบัน</div>
+                  <div class="font-bold text-slate-900 mt-0.5">${esc(sum.statusLabel)}</div>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-emerald-200">
+                  <div class="text-slate-500">ยอดรับ / หักสะสม</div>
+                  <div class="font-bold text-emerald-700 text-sm mt-0.5">${formatCurrency(sum.received)} บาท</div>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-rose-200">
+                  <div class="text-slate-500">ยอดจ่ายคืนแล้ว</div>
+                  <div class="font-bold text-rose-700 text-sm mt-0.5">${formatCurrency(sum.refunded)} บาท</div>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-amber-300">
+                  <div class="text-slate-500">คงเหลือสุทธิ</div>
+                  <div class="font-bold text-slate-900 text-sm mt-0.5">${formatCurrency(sum.netBalance)} บาท</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recorded Transactions Table -->
+            <div class="p-4 overflow-y-auto flex-1">
+              ${recordedRows.length === 0 ? `
+                <div class="text-center py-10 text-slate-500 text-sm border border-dashed border-slate-300 rounded-xl">
+                  ยังไม่มีรายการรับ-จ่ายเงินค้ำประกันที่บันทึกไว้สำหรับพนักงานรายนี้
+                </div>
+              ` : `
+                <div class="overflow-x-auto border border-slate-300 rounded-xl">
+                  <table class="w-full border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr style="background-color: var(--ktd-section-bg); color: var(--ktd-section-text);" class="border-b-2 ktd-gold-border">
+                        <th class="border border-slate-300 px-2 py-2 text-center w-16">แถวที่</th>
+                        <th class="border border-slate-300 px-2 py-2 text-center w-28">วันที่</th>
+                        <th class="border border-slate-300 px-2.5 py-2 text-left">รายการ</th>
+                        <th class="border border-slate-300 px-2 py-2 text-right w-28">รับ/หัก (บาท)</th>
+                        <th class="border border-slate-300 px-2 py-2 text-right w-28">จ่ายคืน (บาท)</th>
+                        <th class="border border-slate-300 px-2 py-2 text-center w-28">วิธีรับ/จ่าย</th>
+                        <th class="border border-slate-300 px-2.5 py-2 text-left">ผู้รับเงิน / เอกสารอ้างอิง</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      ${recordedRows.map(({ row, lineNo }) => {
+                        const amt = parseNum(row.amount);
+                        const isRefund = (row.type || '').includes('คืน');
+                        return `
+                          <tr class="hover:bg-slate-50">
+                            <td class="border border-slate-300 px-2 py-1.5 text-center font-semibold">${lineNo}</td>
+                            <td class="border border-slate-300 px-2 py-1.5 text-center">${esc(row.date || '-')}</td>
+                            <td class="border border-slate-300 px-2.5 py-1.5 font-medium">${esc(row.type || '-')}</td>
+                            <td class="border border-slate-300 px-2 py-1.5 text-right font-semibold text-emerald-700">${!isRefund && amt > 0 ? formatCurrency(amt) : '-'}</td>
+                            <td class="border border-slate-300 px-2 py-1.5 text-right font-semibold text-rose-700">${isRefund && amt > 0 ? formatCurrency(amt) : '-'}</td>
+                            <td class="border border-slate-300 px-2 py-1.5 text-center">${esc(row.method || '-')}</td>
+                            <td class="border border-slate-300 px-2.5 py-1.5">${esc([row.receiverSign, row.remark].filter(Boolean).join(' • ') || '-')}</td>
+                          </tr>
+                        `;
+                      }).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              `}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderToast() {
+      if (!state.toastMessage) return '';
+      const { message, type } = state.toastMessage;
+      const colorClass = type === 'error'
+        ? 'bg-rose-600 text-white border-rose-300'
+        : type === 'success'
+          ? 'bg-emerald-700 text-white border-emerald-300'
+          : 'bg-[#0a1f44] text-amber-200 border-amber-400';
+
+      return `
+        <div class="no-print fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl shadow-2xl border ${colorClass} text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all">
+          <span>${type === 'error' ? '⚠️' : type === 'success' ? '✅' : 'ℹ️'}</span>
+          <span>${esc(message)}</span>
+        </div>
+      `;
+    }
+
+    // Helper to refresh select dropdown without re-rendering full form while typing employee name
+    window.renderEmployeeSelectOnly = function () {
+      const sel = document.getElementById('employee-select');
+      if (!sel) return;
+      const rec = getCurrentRecord();
+      const s = calculateRecordSummary(rec);
+      const opt = sel.querySelector(`option[value="${rec.id}"]`);
+      if (opt) {
+        opt.textContent = `${rec.label} [บันทึก ${s.recordedCount} แถว | คงเหลือ ${formatCurrency(s.netBalance)} บ.]`;
+      }
+    };
+
+    function render() {
+      applyThemeVariables();
+      const rec = getCurrentRecord();
+      const appEl = document.getElementById('app');
+
+      let bodyContent = '';
+      if (state.activeTab === 'report') {
+        bodyContent = renderReportView();
+      } else if (state.activeTab === 'admin') {
+        bodyContent = renderAdminView();
+      } else {
+        bodyContent = `
+          <main class="flex-1 w-full max-w-[1400px] mx-auto px-2.5 sm:px-6 py-5">
+            ${renderStatusNotificationBar(rec)}
+            ${renderFormDocument(rec, { isReportMode: false, hideEmptyInReport: false })}
+          </main>
+        `;
+      }
+
+      appEl.innerHTML = `
+        ${renderTopNav()}
+        ${bodyContent}
+        ${renderEmployeeLedgerModal()}
+        ${renderPrintPreviewModal()}
+        ${renderToast()}
+      `;
+    }
+
+    // Initialize application on window load
+    window.addEventListener('DOMContentLoaded', () => {
+      render();
+    });
+  </script>
+</body>
+</html>
